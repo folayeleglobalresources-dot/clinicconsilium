@@ -292,4 +292,5 @@ document.querySelectorAll('[data-availability-filter]').forEach(select=>select.a
 document.querySelectorAll('[data-preview-csv]').forEach(input=>input.addEventListener('change',()=>{const toast=document.getElementById('toast');toast.textContent=input.files?.[0]?'Preview only — file selected, not uploaded.':'No file selected.';toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}));
 document.querySelectorAll('[data-preview-upload]').forEach(button=>button.addEventListener('click',()=>{const toast=document.getElementById('toast');toast.textContent='CSV upload is not active. No file was sent or stored.';toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}));})();})();
 </script><link rel="stylesheet" href="assets/dashboard-shell.css">
+<link rel="stylesheet" href="assets/app-experience.css">
 </body></html>

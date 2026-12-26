@@ -321,4 +321,5 @@ h1,h2,h3,strong{font-family:Manrope,Inter,Arial,sans-serif}.topline{height:32px;
 document.querySelectorAll('[data-demo-slot]').forEach(slot=>slot.addEventListener('click',()=>{const active=slot.getAttribute('aria-pressed')==='true';slot.setAttribute('aria-pressed',String(!active));slot.textContent=active?'Available?':'Selected';toast.textContent='Preview only — this availability change is not saved.';toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}));
 document.querySelectorAll('[data-demo-action]').forEach(action=>action.addEventListener('click',()=>{toast.textContent='Preview only — no referral action was saved or sent.';toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}));})();
 </script><link rel="stylesheet" href="assets/dashboard-shell.css">
+<link rel="stylesheet" href="assets/app-experience.css">
 </body></html>
