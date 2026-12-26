@@ -151,7 +151,14 @@ footer{background:#043D2E!important;color:#E5F0EA!important}footer p,footer a,fo
     <meta name="twitter:title" content="ClinicConsilium — Trusted Healthcare. Without Borders.">
     <meta name="twitter:description" content="ClinicConsilium is building a more connected way to navigate healthcare, bringing health information, care pathways and trusted partners into one place.">
     <meta name="twitter:image" content="https://clinicconsilium.vercel.app/assets/clinicconsilium-social-card.svg">
-  </head>
+  <style id="landing-page-visibility-fix">
+/* Keep all landing-page copy visible even if animation scripts are unavailable. */
+.reveal{opacity:1!important;transform:none!important}
+/* The dark commitments band needs light headings for readable contrast. */
+.section.ink h2,.section.ink h3{color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important}
+.section.ink .section-head p{color:#D5E8DE!important}
+</style>
+</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="announcement"><div class="wrap"><span>ClinicConsilium · Trusted Healthcare. Without Borders.</span><b>Building a more connected healthcare journey · Nigeria first</b></div></div>
