@@ -66,3 +66,24 @@ body{background:linear-gradient(135deg,#075E45 0%,#064F3C 46%,#043D2E 100%);back
 .footer,footer{padding:28px 0 16px!important}
 .footer-top,.foot-top{padding-bottom:18px!important}
 @media(max-width:700px){.navin,.nav .w{min-height:62px!important}.brand img,.brand-logo{max-height:46px!important}}
+
+/* Brand system refinement: use the same restrained evergreen palette and type scale. */
+
+/* Sharper, consistent public-site surfaces and accessible contrast. */
+:root{--navy:var(--cc-primary-dark);--teal:var(--cc-primary);--green:var(--cc-primary);--deep:var(--cc-primary-dark);--ink:var(--cc-text);--muted:var(--cc-muted);--line:var(--cc-line)}
+body{background:var(--cc-page);color:var(--cc-text)}
+.topline{background:#063D2C!important;color:#E8F3EC!important}
+.topline strong{color:var(--cc-lime)!important}
+.nav,header.nav,.header,.site-header{background:rgba(255,255,255,.97)!important;color:var(--cc-text)!important;border-bottom:1px solid var(--cc-line)!important;box-shadow:0 5px 22px rgba(6,69,50,.055)!important}
+.links a,.nav a{color:#29483A!important}
+.links a:hover,.nav a:hover,.links a[aria-current=page]{color:var(--cc-primary)!important}
+.hero,.contact-hero{background:linear-gradient(125deg,#EAF4ED 0%,#FFFFFF 56%,#E1F0E6 100%)!important;color:var(--cc-text)!important}
+.hero h1,.hero h2,.hero h3,.contact-hero h1{color:var(--cc-primary-dark)!important}
+.hero p,.hero-copy,.lead,.contact-hero p{color:#4D6559!important}
+.eyebrow,.kicker,.section-label{color:var(--cc-primary)!important}
+.button.primary,.btn.primary,.btn.dark,.button-primary,.primary-action{background:var(--cc-primary)!important;border-color:var(--cc-primary)!important;color:#fff!important}
+.button.primary:hover,.btn.primary:hover,.btn.dark:hover{background:var(--cc-primary-dark)!important}
+.card,.path,.feature-card,.resource-card,.insight-card,.service-card,.info-card,.faq-item,.contact-card{
+ border-color:var(--cc-line)!important;box-shadow:var(--cc-shadow)!important;border-radius:18px!important
+}
+.section.tint,.section.white,.tint{background:#EDF5EF!important}
