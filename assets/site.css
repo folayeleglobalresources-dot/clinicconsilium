@@ -236,4 +236,4 @@ body .cc-app-header small {
 
 
 /* Consistent 90% interface scale for pages using the shared public stylesheet. */
-body { zoom: 0.9; width: 111.111111%; }
+html { zoom: 0.9; }
