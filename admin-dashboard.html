@@ -975,7 +975,7 @@ function render(){
  const action=document.createElement('td');action.textContent='⋯';action.style.color='#8092A2';tr.append(c,type,emailCell,st,date,follow,owner,action);tbody.append(tr);
  });document.getElementById('resultCount').textContent='Showing '+items.length+' of '+records.length+' loaded requests';document.getElementById('tableFootNote').textContent='Select a request to inspect details and manage its next step';document.getElementById('journeyTotal').nextElementSibling.textContent='live enquiries';
 }
-let partnerApplications=[];let partnerFeedAvailable=false;let lastReportRefresh=null;
+let lastReportRefresh=null;
 function setReportText(id,value){const el=document.getElementById(id);if(el)el.textContent=value}
 function safeDate(value){const d=new Date(value);return Number.isNaN(d.getTime())?null:d}
 function renderCommandReports(){
