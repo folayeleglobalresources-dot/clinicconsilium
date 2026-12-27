@@ -1,151 +1,258 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#043D2E"><meta name="description" content="Discover the purpose, values and responsible approach behind ClinicConsilium."><meta name="robots" content="index,follow"><title>About ClinicConsilium | Trusted Healthcare. Without Borders.</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><style>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#043D2E">
+  <meta name="description" content="Learn about ClinicConsilium, our mission to make healthcare pathways clearer, our vision for more connected care and the values guiding our work.">
+  <meta name="robots" content="index,follow">
+  <title>About ClinicConsilium | Our Mission, Vision & Values</title>
+  <link rel="canonical" href="https://clinicconsilium.vercel.app/about.html">
+  <link rel="icon" type="image/png" href="/assets/clinicconsilium-logo-optimized.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ClinicConsilium">
+  <meta property="og:title" content="About ClinicConsilium | Our Mission, Vision & Values">
+  <meta property="og:description" content="The purpose, principles and people-centred approach behind ClinicConsilium.">
+  <meta property="og:url" content="https://clinicconsilium.vercel.app/about.html">
+  <meta property="og:image" content="https://clinicconsilium.vercel.app/assets/clinicconsilium-social-card.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About ClinicConsilium">
+  <meta name="twitter:description" content="Our mission, vision and values for clearer healthcare pathways.">
+  <meta name="twitter:image" content="https://clinicconsilium.vercel.app/assets/clinicconsilium-social-card.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/design.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <style>
+    .about-page{background:#fff;color:#142D24}
+    .about-page .wrap{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+    .about-hero{position:relative;overflow:hidden;padding:clamp(62px,8vw,104px) 0 76px;background:linear-gradient(125deg,#F2F8F5 0%,#fff 58%,#E8F3EC 100%)}
+    .about-hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #0B806025;border-radius:50%;right:-210px;top:-290px;pointer-events:none}
+    .about-hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,6vw,82px);align-items:center;position:relative;z-index:1}
+    .about-kicker{display:inline-flex;align-items:center;gap:10px;color:#087653;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    .about-kicker:before{content:"";width:25px;height:2px;background:#10A875}
+    .about-hero h1{max-width:720px;margin:18px 0 20px;color:#064532;font:800 clamp(42px,5.4vw,68px)/1.06 Manrope, sans-serif;letter-spacing:-.055em}
+    .about-hero h1 span{color:#087653}
+    .about-lead{max-width:650px;margin:0;color:#435D51;font-size:17px;line-height:1.8}
+    .about-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .about-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 19px;border-radius:10px;font-size:13px;font-weight:800;text-decoration:none;transition:transform .18s,background .18s}
+    .about-btn:hover{transform:translateY(-2px)}
+    .about-btn.primary{background:#075E45;color:#fff}
+    .about-btn.secondary{background:#fff;border:1px solid #CFE0D5;color:#064532}
+    .about-visual{position:relative;min-height:390px;display:grid;place-items:center}
+    .about-orbit{position:absolute;width:min(100%,390px);aspect-ratio:1;border:1px solid #AFCFBD;border-radius:50%}
+    .about-orbit:before,.about-orbit:after{content:"";position:absolute;border:1px solid #C8DED1;border-radius:50%}
+    .about-orbit:before{inset:12%}.about-orbit:after{inset:25%}
+    .about-core{position:relative;z-index:1;width:190px;aspect-ratio:1;border-radius:42px;display:grid;place-items:center;text-align:center;padding:22px;background:linear-gradient(145deg,#087653,#043D2E);box-shadow:0 24px 55px #06453230;color:#fff}
+    .about-core strong{font:800 22px/1.1 Manrope,sans-serif;letter-spacing:-.04em}
+    .about-core span{display:block;margin-top:9px;color:#DDF28C;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+    .orbit-tag{position:absolute;z-index:2;padding:10px 14px;border:1px solid #D8E6DE;border-radius:12px;background:#fff;box-shadow:0 10px 28px #043D2E10;color:#234638;font-size:12px;font-weight:800}
+    .orbit-tag.one{top:8%;left:2%}.orbit-tag.two{right:-1%;top:32%}.orbit-tag.three{bottom:8%;left:12%}
+    .about-section{padding:clamp(58px,7vw,88px) 0}
+    .about-section.soft{background:#F5F9F6}
+    .about-section.dark{background:#043D2E;color:#fff}
+    .about-heading{max-width:760px;margin-bottom:36px}
+    .about-heading h2{margin:13px 0 12px;color:#043D2E;font:800 clamp(30px,4vw,46px)/1.14 Manrope,sans-serif;letter-spacing:-.045em}
+    .about-heading p{margin:0;color:#52685E;font-size:15px;line-height:1.8}
+    .about-section.dark .about-heading h2{color:#fff}
+    .about-section.dark .about-heading p{color:#D0E2D7}
+    .purpose-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .purpose-card{position:relative;min-height:260px;padding:30px;border:1px solid #D8E6DE;border-radius:20px;background:#fff;box-shadow:0 10px 28px #043D2E08}
+    .purpose-label{display:inline-flex;align-items:center;gap:8px;color:#087653;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+    .purpose-label:before{content:"";width:20px;height:2px;background:#10A875}
+    .purpose-card h3{margin:20px 0 12px;color:#043D2E;font:800 27px/1.2 Manrope,sans-serif;letter-spacing:-.035em}
+    .purpose-card p{max-width:520px;margin:0;color:#52685E;font-size:14px;line-height:1.8}
+    .purpose-mark{position:absolute;right:24px;top:20px;color:#E4F1E9;font:800 68px/1 Manrope,sans-serif}
+    .values-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .value-card{padding:25px;border:1px solid #D8E6DE;border-radius:17px;background:#fff}
+    .value-number{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#E8F3EC;color:#075E45;font:800 12px Manrope,sans-serif}
+    .value-card h3{margin:19px 0 8px;color:#043D2E;font:800 19px/1.25 Manrope,sans-serif}
+    .value-card p{margin:0;color:#52685E;font-size:13px;line-height:1.75}
+    .commitment-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+    .commitment-panel{padding:30px;border-radius:20px;background:#E8F3EC}
+    .commitment-panel h3{margin:0 0 12px;color:#043D2E;font:800 23px Manrope,sans-serif}
+    .commitment-panel p{margin:0;color:#435D51;font-size:14px;line-height:1.8}
+    .commitment-list{display:grid;gap:16px;margin:0;padding:0;list-style:none}
+    .commitment-list li{display:flex;gap:13px;align-items:flex-start;color:#435D51;font-size:14px;line-height:1.7}
+    .commitment-list li:before{content:"✓";flex:0 0 24px;width:24px;height:24px;display:grid;place-items:center;border-radius:50%;background:#E8F3EC;color:#075E45;font-weight:900;font-size:12px}
+    .phase-note{margin-top:24px;padding:17px 19px;border:1px solid #CFE0D5;border-radius:12px;background:#F5F9F6;color:#435D51;font-size:13px;line-height:1.7}
+    .about-cta{padding:0 0 76px}
+    .about-cta-inner{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:38px 42px;border-radius:22px;background:linear-gradient(115deg,#075E45,#043D2E);color:#fff}
+    .about-cta h2{margin:0 0 9px;color:#fff;font:800 clamp(25px,3vw,36px)/1.2 Manrope,sans-serif;letter-spacing:-.04em}
+    .about-cta p{max-width:660px;margin:0;color:#D6E8DE;font-size:14px;line-height:1.7}
+    .about-cta .about-btn{flex-shrink:0;background:#DDF28C;color:#043D2E}
+    @media(max-width:850px){.about-hero-grid{grid-template-columns:1fr;gap:22px}.about-visual{min-height:330px}.about-orbit{width:310px}.values-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.commitment-grid{gap:24px}}
+    @media(max-width:600px){.about-page .wrap{width:calc(100% - 32px)}.about-hero{padding:48px 0 42px}.about-lead{font-size:15px}.about-visual{min-height:290px}.about-orbit{width:270px}.about-core{width:150px;border-radius:32px}.about-core strong{font-size:19px}.orbit-tag{font-size:10px;padding:8px 10px}.orbit-tag.two{right:0}.about-section{padding:54px 0}.purpose-grid,.values-grid,.commitment-grid{grid-template-columns:1fr}.purpose-card{min-height:0;padding:24px}.purpose-card h3{font-size:24px}.about-cta{padding-bottom:48px}.about-cta-inner{padding:27px;align-items:flex-start;flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){.about-btn{transition:none}}
+  </style>
+</head>
+<body class="about-page">
+<header class="header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="ClinicConsilium home"><img src="assets/clinicconsilium-logo-optimized.png" alt="ClinicConsilium"></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="services.html">Services</a><a href="how-it-works.html">How it works</a><a href="providers.html">For professionals</a><a href="international-care.html">International care</a><a href="about.html" aria-current="page">About</a><a class="nav-cta" href="contact.html">Make an enquiry</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="about-hero">
+    <div class="wrap about-hero-grid">
+      <div>
+        <span class="about-kicker">About ClinicConsilium</span>
+        <h1>Healthcare should be easier to <span>understand and navigate.</span></h1>
+        <p class="about-lead">ClinicConsilium is a Nigeria-first healthcare access and coordination initiative. We are building clearer ways for people to understand care options, find reliable health information and navigate the steps involved in seeking healthcare.</p>
+        <div class="about-actions">
+          <a class="about-btn primary" href="#mission">Our mission</a>
+          <a class="about-btn secondary" href="how-it-works.html">How it works <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="about-visual" aria-label="Clarity, connection and coordination at the centre of our approach">
+        <div class="about-orbit" aria-hidden="true"></div>
+        <span class="orbit-tag one">Clear information</span>
+        <span class="orbit-tag two">Connected pathways</span>
+        <span class="orbit-tag three">People first</span>
+        <div class="about-core"><div><strong>Care, made clearer.</strong><span>Nigeria first · Africa outlook</span></div></div>
+      </div>
+    </div>
+  </section>
 
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--white);color:var(--ink);font:15px/1.7 'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}button,a{touch-action:manipulation}.wrap{width:min(1180px,calc(100% - 44px));margin-inline:auto}
-.topline{background:var(--navy);color:#eaf4f6;font-size:11px;letter-spacing:.15px}.topline .wrap{min-height:34px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.topline strong{color:#9ce3da;font-weight:700}
-.nav{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.navin{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;color:var(--navy);flex-shrink:0}.brand-mark{height:43px;width:43px;border-radius:14px;display:grid;place-items:center;background:var(--navy);color:#8be0d6;font-size:23px;box-shadow:inset 0 0 0 1px #0B806055}.brand-name{font:800 17px/1.1 Manrope,sans-serif;letter-spacing:-.6px}.brand-name small{display:block;font:700 8px/1.8 'DM Sans',sans-serif;letter-spacing:1.7px;color:var(--teal)}.links{display:flex;align-items:center;gap:20px;font-size:12px;font-weight:700;color:#52677f}.links a:hover,.footlinks a:hover{color:var(--teal)}.button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:12px 18px;border:1px solid transparent;border-radius:11px;font-size:12px;font-weight:800;line-height:1.25;transition:transform .18s,box-shadow .18s,background .18s}.button:hover{transform:translateY(-2px)}.primary{background:var(--teal);color:#062f39;box-shadow:0 8px 22px #0B806024}.secondary{background:#fff;border-color:#cfdae5;color:var(--navy)}.menu{display:none;border:1px solid var(--line);border-radius:10px;background:white;color:var(--navy);padding:10px 13px}
-.hero{position:relative;overflow:hidden;background:linear-gradient(112deg,#F3F6FA 0%,#F3F6FA 49%,#E3F5F2 100%);padding:66px 0 62px}.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #0B806033;border-radius:50%;right:-235px;top:-250px;pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:58px;align-items:center;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--teal);font-size:10px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:2px;background:var(--teal)}h1,h2,h3{font-family:'Playfair Display',Georgia,serif}h1{font-size:clamp(43px,5.4vw,68px);line-height:1.06;letter-spacing:-1.6px;font-weight:600;color:var(--navy);margin:18px 0 20px}h1 em{color:var(--teal);font-weight:500}.hero-copy{font-size:16px;color:var(--muted);max-width:570px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:27px 0 21px}.trust-note{display:flex;align-items:center;gap:9px;color:#5d6b7c;font-size:11px}.trust-icon{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#dff4ef;color:var(--navy);font-weight:900}.hero-media{position:relative}.hero-media img{width:100%;height:470px;object-fit:cover;border-radius:26px;box-shadow:0 28px 70px #075E4527}.image-caption{position:absolute;left:-22px;bottom:24px;background:white;border:1px solid #e0e7ef;border-radius:15px;padding:15px 18px;max-width:240px;box-shadow:var(--shadow);font-size:12px;color:var(--muted)}.image-caption strong{display:block;color:var(--navy);font-size:14px;margin-bottom:3px}
-.section{padding:78px 0}.section.tint{background:#F7F9FC}.section.dark{background:var(--navy);color:white}.section-head{max-width:730px;margin-bottom:34px}.section-head h2{font-size:clamp(31px,4vw,45px);line-height:1.15;letter-spacing:-.7px;color:var(--navy);margin:13px 0}.section.dark .section-head h2{color:white}.section-head p{font-size:15px;color:var(--muted);margin:0}.section.dark .section-head p{color:#d0dce8}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{height:100%;background:white;border:1px solid var(--line);border-radius:17px;padding:25px;box-shadow:0 8px 26px #075E4506;transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.card .number{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--teal-soft);color:var(--navy);font-size:11px;font-weight:900;margin-bottom:17px}.card h3{font-size:22px;line-height:1.22;color:var(--navy);margin:0 0 10px}.card p{font-size:13px;color:var(--muted);margin:0 0 14px}.card a{font-size:12px;font-weight:800;color:var(--teal)}.card a:hover{text-decoration:underline}.card-link{display:inline-flex;margin-top:8px}.feature-band{display:grid;grid-template-columns:.9fr 1.1fr;gap:42px;align-items:center;background:#F3F6FA;border:1px solid var(--line);border-radius:24px;padding:28px}.feature-band img{height:340px;width:100%;object-fit:cover;border-radius:17px}.feature-band h2{font-size:clamp(29px,3vw,40px);line-height:1.16;color:var(--navy);margin:12px 0}.feature-band p{color:var(--muted)}.checks{list-style:none;padding:0;margin:20px 0;display:grid;gap:11px}.checks li{display:flex;gap:10px;color:#42566c;font-size:13px}.checks li:before{content:"✓";flex-shrink:0;display:grid;place-items:center;width:21px;height:21px;border-radius:50%;background:#dff4ef;color:var(--navy);font-weight:900;font-size:11px}
-.cta-wrap{padding:0 0 76px}.cta{position:relative;overflow:hidden;background:linear-gradient(115deg,#075E45,#043D2E);color:white;border-radius:24px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:28px}.cta:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #9ce3da45;border-radius:50%;right:120px;top:-170px}.cta-copy{position:relative;z-index:1;max-width:720px}.cta h2{font-size:clamp(29px,3.4vw,40px);line-height:1.15;margin:0 0 10px}.cta p{color:#d2dfeb;margin:0;max-width:650px;font-size:14px}.cta .button{position:relative;z-index:1;flex-shrink:0}
-.footer{background:#F3F6FA;border-top:1px solid var(--line);padding:34px 0 22px;color:#5d6b7c;font-size:12px}.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-bottom:25px}.footer-brand{max-width:360px}.footer-brand strong{display:block;color:var(--navy);font:800 16px Manrope,sans-serif;margin-bottom:8px}.footer-brand p{margin:0;max-width:340px}.footlinks{display:flex;gap:14px 20px;flex-wrap:wrap;align-content:flex-start;max-width:520px}.footlinks a{font-weight:700}.footer-bottom{border-top:1px solid var(--line);padding-top:17px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:11px}.disclaimer{color:#697a8c;max-width:760px}
-@media(max-width:950px){.links{gap:12px}.links a:nth-child(4),.links a:nth-child(5){display:none}.hero-grid{gap:32px}.hero-media img{height:420px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){.wrap{width:min(100% - 32px,1180px)}.navin{min-height:70px;gap:12px}.brand-mark{height:38px;width:38px}.brand-name{font-size:15px}.menu{display:block}.links{display:none;position:absolute;left:16px;right:16px;top:70px;background:white;border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:0}.links.open{display:flex}.links a,.links a:nth-child(4),.links a:nth-child(5){display:block;padding:12px 8px;border-bottom:1px solid #edf1f5}.links a:last-child{border-bottom:0}.navin{position:relative}.hero{padding:42px 0 44px}.hero-grid{grid-template-columns:1fr;gap:27px}.hero h1{font-size:clamp(42px,12vw,58px)}.hero-media img{height:310px;border-radius:19px}.image-caption{left:12px;bottom:12px}.section{padding:54px 0}.grid{grid-template-columns:1fr}.card{padding:22px}.feature-band{grid-template-columns:1fr;padding:18px;gap:22px}.feature-band img{height:250px}.cta-wrap{padding-bottom:48px}.cta{padding:28px;align-items:flex-start;flex-direction:column}.topline .wrap{padding:7px 0}.footer-top{flex-direction:column}.footer-bottom{flex-direction:column}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
-</style><link rel="stylesheet" href="assets/design.css">
-<style>
-/* ClinicConsilium homepage shell and consistent emerald page styling */
+  <section class="about-section" id="who-we-are">
+    <div class="wrap">
+      <div class="about-heading">
+        <span class="about-kicker">Who we are</span>
+        <h2>A clearer way through a complex healthcare journey.</h2>
+        <p>Finding care can involve more than choosing a hospital or booking an appointment. People may need to understand unfamiliar terms, compare possible pathways, prepare questions, seek referrals or coordinate follow-up. We believe those steps should be easier to make sense of.</p>
+      </div>
+      <div class="purpose-grid">
+        <article class="purpose-card">
+          <span class="purpose-mark" aria-hidden="true">01</span>
+          <span class="purpose-label">Our role</span>
+          <h3>Make the next step clearer.</h3>
+          <p>ClinicConsilium is being developed to bring useful healthcare information, guidance and potential care connections into a more understandable journey. We aim to help people navigate the system—not replace the professionals who provide care.</p>
+        </article>
+        <article class="purpose-card">
+          <span class="purpose-mark" aria-hidden="true">02</span>
+          <span class="purpose-label">Our starting point</span>
+          <h3>Designed around Nigeria.</h3>
+          <p>We are starting with the realities of healthcare access in Nigeria, while keeping a wider African perspective. Our ambition is to support clearer connections between people, healthcare professionals and care organisations as the platform develops.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-body{background:#fff!important;color:#102B24!important}
-.wrap{width:min(1220px,calc(100% - 48px))!important;margin-left:auto!important;margin-right:auto!important}
-.announcement{background:#043D2E!important;color:#fff!important;font-size:13px!important;letter-spacing:0!important}
-.announcement .wrap{min-height:32px!important;height:32px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:16px!important}
-.announcement b{color:#D9EF9B!important;font-weight:700!important}
-header.header{position:sticky!important;top:0!important;z-index:50!important;background:#fff!important;background-color:#fff!important;background-image:none!important;border-bottom:1px solid #DCE8E1!important;backdrop-filter:blur(12px)!important}
-header.header .nav{position:static!important;top:auto!important;z-index:auto!important;background:transparent!important;backdrop-filter:none!important;border:0!important}
-header.header .wrap.nav{min-height:72px!important;height:72px!important;display:flex!important;align-items:center!important;gap:20px!important}
-header.header .brand{display:flex!important;align-items:center!important;flex-shrink:0!important}
-header.header .brand img{display:block!important;width:auto!important;height:auto!important;max-height:48px!important;max-width:190px!important;object-fit:contain!important}
-header.header .links{display:flex!important;position:static!important;align-items:center!important;gap:18px!important;margin-left:auto!important;background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;box-shadow:none!important;font-size:13px!important;color:#173B2D!important}
-header.header .links a{display:inline-flex!important;padding:0!important;border:0!important;font-size:13px!important;font-weight:700!important;color:#173B2D!important;white-space:nowrap!important}
-header.header .links a:hover,header.header .links a[aria-current=page]{color:#075E45!important}
-header.header .menu{display:none!important;margin-left:auto!important;width:42px!important;height:42px!important;padding:0!important;border:1px solid #D5E5DC!important;border-radius:50%!important;background:#F2F8F5!important;color:#043D2E!important;font-size:20px!important}
-.hero{background:linear-gradient(120deg,#F2F8F5 0%,#fff 58%,#E8F4ED 100%)!important}
-.hero:after{border-color:#0B806033!important}
-.eyebrow{color:#075E45!important}
-.eyebrow:before{background:#075E45!important}
-h1,h2,h3{font-family:'Manrope','DM Sans',sans-serif!important;letter-spacing:-.04em!important}
-h1{color:#043D2E!important;font-weight:800!important}
-h1 em{color:#075E45!important}
-.hero-copy,.section-head p,.card p,.feature-band p{color:#405A50!important}
-.button.primary{background:#075E45!important;color:#fff!important;box-shadow:0 8px 22px #075e4520!important}
-.button.secondary{background:#fff!important;border-color:#D5E5DC!important;color:#043D2E!important}
-.trust-icon,.card .number,.checks li:before{background:#EAF4EE!important;color:#075E45!important}
-.section{padding:76px 0!important}
-.section.tint{background:#F2F8F5!important}
-.section-head h2,.card h3,.feature-band h2{color:#043D2E!important}
-.card{border-color:#D5E5DC!important;border-radius:18px!important;box-shadow:0 8px 26px #102b2408!important}
-.card:hover{box-shadow:0 20px 45px #102b2415!important}
-.card a{color:#075E45!important}
-.feature-band{background:#F2F8F5!important;border-color:#D5E5DC!important;border-radius:22px!important}
-.feature-band img{object-fit:cover!important}
-.cta{background:linear-gradient(115deg,#043D2E,#075E45)!important;border-radius:22px!important}
-.cta .button.primary{background:#D9EF9B!important;color:#043D2E!important}
-footer{display:block!important;width:100%!important;background:#043D2E!important;color:#D6E8DE!important;padding:40px 0!important;border:0!important}
-footer>.wrap{width:min(1220px,calc(100% - 48px))!important;margin:0 auto!important}
-footer .foot-top{display:grid!important;grid-template-columns:1.25fr repeat(3,1fr)!important;gap:24px!important;align-items:start!important;padding:0!important;border:0!important}
-footer .foot-brand img{display:block!important;width:auto!important;max-width:190px!important;height:auto!important;max-height:56px!important;object-fit:contain!important;background:transparent!important;padding:0!important;border-radius:0!important;margin:0 0 12px!important}
-footer .foot-brand p{font-size:12px!important;line-height:1.6!important;color:#D6E8DE!important}
-footer .foot-col b{display:block!important;font-size:12px!important;margin:0 0 10px!important;color:#fff!important;font-family:'DM Sans',sans-serif!important}
-footer .foot-col a{display:block!important;font-size:12px!important;padding:3px 0!important;color:#D6E8DE!important;font-weight:500!important}
-footer .foot-col a:hover,footer .foot-bottom a:hover{color:#D9EF9B!important}
-footer .disclaimer{margin-top:18px!important;padding:0!important;background:transparent!important;border:0!important;border-radius:0!important;color:#D6E8DE!important;font-size:10px!important;line-height:1.5!important;max-width:none!important}
-footer .foot-bottom{display:flex!important;justify-content:space-between!important;gap:16px!important;margin-top:14px!important;padding-top:12px!important;border-top:1px solid #ffffff24!important;color:#D6E8DE!important;font-size:11px!important}
-footer .foot-bottom a{color:#D6E8DE!important;margin-left:16px!important}
-@media(max-width:1000px){header.header .links{gap:12px!important}header.header .links a{font-size:12px!important}header.header .wrap.nav{gap:12px!important}}
-@media(max-width:800px){
- .announcement .wrap{min-height:30px!important;height:30px!important;justify-content:center!important;text-align:center!important}
- .announcement .wrap span:first-child{display:none!important}
- header.header .wrap.nav{min-height:60px!important;height:60px!important}
- header.header .menu{display:block!important}
- header.header .links{display:none!important;position:absolute!important;top:100%!important;left:0!important;right:0!important;background:#fff!important;padding:14px 24px 20px!important;border-bottom:1px solid #DCE8E1!important;box-shadow:0 18px 30px #102b2418!important;flex-direction:column!important;align-items:stretch!important;gap:0!important}
- header.header .links.open{display:flex!important}
- header.header .links a{display:block!important;padding:11px 0!important;font-size:14px!important;border-bottom:1px solid #edf2ee!important}
- footer .foot-top{grid-template-columns:1fr 1fr!important}
- .hero{padding:48px 0 42px!important}
- .section{padding:56px 0!important}
- .cta{padding:28px!important;align-items:flex-start!important;flex-direction:column!important}
- .footer-bottom{display:block!important}
-}
-@media(max-width:540px){
- .wrap,footer>.wrap{width:calc(100% - 32px)!important}
- header.header .brand img{max-height:44px!important;max-width:170px!important}
- footer .foot-top{grid-template-columns:1fr 1fr!important;gap:22px 16px!important}
- footer .foot-brand{grid-column:1/-1!important}
- footer .foot-brand img{max-height:52px!important}
- footer .foot-bottom{font-size:10px!important;flex-wrap:wrap!important}
- .hero-media img{height:300px!important}
-}
-</style><style id="compact-footer-overrides">
-footer{padding:14px 0 10px!important}footer>.wrap{max-width:1220px!important}
-footer .foot-top{grid-template-columns:1.15fr repeat(3,1fr)!important;gap:14px!important;padding:0!important;margin:0!important}
-footer .foot-brand img{height:48px!important;max-height:48px!important;max-width:180px!important;margin:0 0 5px!important}
-footer .foot-brand p{font-size:10px!important;line-height:1.35!important;margin:0!important}
-footer .foot-col b{font-size:10px!important;margin:0 0 4px!important;line-height:1.25!important}
-footer .foot-col a{font-size:10px!important;line-height:1.25!important;padding:1px 0!important}
-footer .disclaimer{margin-top:7px!important;padding:0!important;font-size:9px!important;line-height:1.25!important;max-width:100%!important}
-footer .foot-bottom{margin-top:7px!important;padding-top:6px!important;font-size:9px!important;line-height:1.3!important}
-@media(max-width:800px){footer{padding:20px 0 12px!important}footer .foot-top{grid-template-columns:1fr 1fr!important;gap:14px!important}footer .foot-brand{grid-column:1/-1!important}footer .disclaimer{font-size:9px!important;line-height:1.35!important}}
-@media(max-width:540px){footer .foot-top{grid-template-columns:1fr 1fr!important;gap:14px 12px!important}footer .foot-brand img{height:48px!important}footer .foot-col a{font-size:10px!important}footer .foot-bottom{flex-wrap:wrap!important}}
-</style><style id="sitewide-contrast-guard">
-body{color:#102B24!important}
-.hero{background-color:#F2F8F5!important;color:#102B24!important}
-.hero h1,.hero h1 span,.hero h1 em,.hero h1 strong,.hero h1 b{color:#043D2E!important;-webkit-text-fill-color:#043D2E!important;background:transparent!important;text-shadow:none!important}
-.hero .eyebrow,.hero .eyebrow span{color:#075E45!important;-webkit-text-fill-color:#075E45!important}
-.hero p,.hero .lead,.hero .hero-copy,.hero .trust-note{color:#344F43!important}
-.section:not(.dark):not(.ink) h2,.section:not(.dark):not(.ink) h3,.card h3,.feature-band h2{color:#043D2E!important}
-.section:not(.dark):not(.ink) p,.card p,.feature-band p,.checks li{color:#344F43!important}
-.btn.primary,.button.primary{background:#075E45!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
-.btn.secondary,.button.secondary{background:#fff!important;color:#043D2E!important;border-color:#9DB9A9!important}
-footer{background:#043D2E!important;color:#E5F0EA!important}
-footer p,footer a,footer .disclaimer,footer .foot-bottom{color:#E5F0EA!important}footer .foot-col b{color:#fff!important}footer a:hover{color:#D9EF9B!important}
-:focus-visible{outline:3px solid #075E45!important;outline-offset:3px!important}
-</style><link rel="stylesheet" href="assets/site.css">
+  <section class="about-section soft" id="mission">
+    <div class="wrap">
+      <div class="about-heading">
+        <span class="about-kicker">Mission & vision</span>
+        <h2>A practical purpose, with a long-term ambition.</h2>
+        <p>Our mission describes the work we are setting out to do. Our vision describes the healthcare experience we hope to help make possible.</p>
+      </div>
+      <div class="purpose-grid">
+        <article class="purpose-card">
+          <span class="purpose-mark" aria-hidden="true">M</span>
+          <span class="purpose-label">Our mission</span>
+          <h3>To make healthcare pathways clearer and more navigable.</h3>
+          <p>We aim to equip people with accessible information and practical guidance, and to develop responsible ways to connect them with relevant healthcare professionals and organisations.</p>
+        </article>
+        <article class="purpose-card">
+          <span class="purpose-mark" aria-hidden="true">V</span>
+          <span class="purpose-label">Our vision</span>
+          <h3>A more connected healthcare experience across Africa.</h3>
+          <p>We envision a future where people can better understand their options, approach care with greater confidence and move between relevant services with less uncertainty.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    <link rel="canonical" href="https://clinicconsilium.vercel.app/about.html">
-    <link rel="icon" type="image/png" href="/assets/clinicconsilium-logo-optimized.png">
-    <meta name="theme-color" content="#075E45">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="ClinicConsilium">
-    <meta property="og:title" content="About ClinicConsilium | Trusted Healthcare. Without Borders. | ClinicConsilium">
-    <meta property="og:description" content="Discover the purpose, values and responsible approach behind ClinicConsilium.">
-    <meta property="og:url" content="https://clinicconsilium.vercel.app/about.html">
-    <meta property="og:image" content="https://clinicconsilium.vercel.app/assets/clinicconsilium-social-card.svg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:type" content="image/svg+xml">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="About ClinicConsilium | Trusted Healthcare. Without Borders. | ClinicConsilium">
-    <meta name="twitter:description" content="Discover the purpose, values and responsible approach behind ClinicConsilium.">
-    <meta name="twitter:image" content="https://clinicconsilium.vercel.app/assets/clinicconsilium-social-card.svg">
-    <link rel="stylesheet" href="assets/app-experience.css">
-</head><body>
-<div class="announcement"><div class="wrap"><span>ClinicConsilium · Trusted Healthcare. Without Borders.</span><b>Building a more connected healthcare journey · Nigeria first</b></div></div>
-<header class="header"><div class="wrap nav">
-<a class="brand" href="index.html" aria-label="ClinicConsilium home"><img src="assets/clinicconsilium-logo-optimized.png" alt="ClinicConsilium — Trusted Healthcare. Without Borders."></a>
-<button class="menu" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
-<nav class="links" id="mainNav" aria-label="Main navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a href="how-it-works.html">How it works</a><a href="providers.html">For providers</a><a href="international-care.html">International care</a><a href="about.html" aria-current="page">About</a><a href="contact.html">Contact</a></nav>
-</div></header>
-<main><section class="hero"><div class="wrap hero-grid"><div><span class="eyebrow">ABOUT CLINICCONSILIUM</span><h1>Making the healthcare journey feel <em>less complicated.</em></h1><p class="hero-copy">We’re developing a healthcare navigation and coordination platform designed to help people understand options, prepare for conversations and connect with care organisations more clearly.</p><div class="actions"><a class="button primary" href="#our-approach">Explore our approach ↗</a><a class="button secondary" href="how-it-works.html">See how it works →</a></div><div class="trust-note"><span class="trust-icon" aria-hidden="true">✓</span><span>Privacy-conscious approach · Clear information · Responsible care navigation</span></div></div><div class="hero-media"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nurse%20in%20an%20African%20Hospital.jpg?width=1600" alt="Nurse working in a hospital in Cameroon" fetchpriority="high"><div class="image-caption"><strong>Care, connected.</strong>Information to help you prepare for the next conversation.</div></div></div></section><section class="section " ><div class="wrap"><div class="section-head"><span class="eyebrow">Why we exist</span><h2>Healthcare is more than a single appointment.</h2><p>A care journey can involve searching for information, choosing a provider, arranging referrals, understanding estimates and coordinating follow-up. When those steps are unclear, people can feel overwhelmed. ClinicConsilium is being built to make the navigation around care easier to understand.</p></div><div class="grid"><article class="card"><div class="number">01</div><h3>Clarity</h3><p>Present useful information in plain language so people can ask better questions and make more informed decisions.</p></article><article class="card"><div class="number">02</div><h3>Connection</h3><p>Help people understand how to approach relevant healthcare organisations and potential partners.</p></article><article class="card"><div class="number">03</div><h3>Coordination</h3><p>Make the steps around a care journey easier to organise—without replacing clinicians or making medical decisions.</p></article></div></div></section><section class="section tint" id="our-approach"><div class="wrap"><div class="section-head"><span class="eyebrow">Our approach</span><h2>Principles that guide the platform</h2><p>We want people to understand what the platform can do today, what is still being developed and where professional care is needed.</p></div><div class="grid"><article class="card"><div class="number">01</div><h3>Patient-centred</h3><p>Respect people’s circumstances, questions and ability to make informed choices.</p></article><article class="card"><div class="number">02</div><h3>Transparent</h3><p>Avoid unsupported claims about providers, outcomes, security certifications or service availability.</p></article><article class="card"><div class="number">03</div><h3>Responsible</h3><p>Protect privacy, communicate limitations and direct clinical decisions to qualified professionals.</p></article></div></div></section><section class="section " ><div class="wrap"><div class="section-head"><span class="eyebrow">Where we are today</span><h2>Built carefully, with room to grow</h2><p>ClinicConsilium is in development. Some pages describe intended capabilities and partnership opportunities; they do not mean that every service, provider listing or digital workflow is currently live.</p></div><div class="grid"><article class="card"><div class="number">01</div><h3>Explore the current website</h3><p>Read about the intended service model and how the platform is being developed.</p><a class="card-link" href="services.html">Learn more ↗</a></article><article class="card"><div class="number">02</div><h3>Provider and partner interest</h3><p>Organisations can learn about the concept and submit an enquiry through the available channels.</p><a class="card-link" href="providers.html">Learn more ↗</a></article><article class="card"><div class="number">03</div><h3>Stay informed</h3><p>Check our insights for educational material and clearly labelled platform updates.</p><a class="card-link" href="insights.html">Learn more ↗</a></article></div></div></section><section class="section tint"><div class="wrap feature-band"><img src="assets/img/illus-people.svg" alt="Illustration of people working together" loading="lazy"><div><span class="eyebrow">A responsible approach</span><h2>Clear expectations are part of better care.</h2><p>We are building ClinicConsilium around useful information, transparent service boundaries and responsible connections. We do not replace qualified clinicians, emergency services or the decisions of patients and their care teams.</p><ul class="checks"><li>Confirm provider details, availability and fees directly.</li><li>Share personal or health information only through appropriate channels.</li><li>Seek qualified clinical advice for diagnosis and treatment decisions.</li></ul><a class="button secondary" href="safety.html">Read our safety guidance ↗</a></div></div></section>
-<section class="cta-wrap"><div class="wrap"><div class="cta"><div class="cta-copy"><h2>Have a question about ClinicConsilium?</h2><p>Contact the team for platform questions, provider interest or partnership enquiries. Please do not use website enquiries for urgent medical needs.</p></div><a class="button primary" href="contact.html">Contact ClinicConsilium ↗</a></div></div></section></main>
-<footer><div class="wrap"><div class="foot-top">
-<div class="foot-brand"><img src="assets/clinicconsilium-logo-optimized.png" alt="ClinicConsilium"><p>Trusted Healthcare. Without Borders.<br>Trusted care, connected.</p></div>
-<div class="foot-col"><b>Explore</b><a href="index.html#pathways">Care pathways</a><a href="how-it-works.html">How it works</a><a href="insights.html">Health insights</a><a href="faq.html">FAQ</a></div>
-<div class="foot-col"><b>For partners</b><a href="provider-interest.html">Professionals</a><a href="hospital-partnerships.html">Hospitals &amp; clinics</a><a href="partnership-enquiry.html">Pharmacy partners</a><a href="partnerships.html">Partnerships</a></div>
-<div class="foot-col"><b>ClinicConsilium</b><a href="about.html">About</a><a href="contact.html">Contact</a><a href="safety.html">Safety</a><a href="trust-security.html">Trust &amp; security</a></div>
-</div>
-<div class="disclaimer">ClinicConsilium is a healthcare access and coordination platform in development. It is not a hospital, pharmacy or emergency service and does not provide diagnosis or treatment. Service availability may change as development progresses. Photographs are illustrative and do not imply partnership or endorsement.</div>
-<div class="foot-bottom"><span>© ClinicConsilium</span><span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="accessibility.html">Accessibility</a></span></div>
-</div></footer>
+  <section class="about-section" id="values">
+    <div class="wrap">
+      <div class="about-heading">
+        <span class="about-kicker">Our values</span>
+        <h2>The principles behind every pathway we build.</h2>
+        <p>These values shape how we communicate, how we develop the platform and how we approach relationships with the people and organisations it is intended to serve.</p>
+      </div>
+      <div class="values-grid">
+        <article class="value-card"><span class="value-number">01</span><h3>People first</h3><p>We respect each person's circumstances, dignity, questions and right to make informed choices.</p></article>
+        <article class="value-card"><span class="value-number">02</span><h3>Clarity</h3><p>We favour plain language, useful explanations and practical next steps over unnecessary complexity.</p></article>
+        <article class="value-card"><span class="value-number">03</span><h3>Integrity</h3><p>We communicate honestly about what is available, what is being developed and what we cannot promise.</p></article>
+        <article class="value-card"><span class="value-number">04</span><h3>Responsibility</h3><p>We recognise the limits of a navigation platform and respect the role of qualified healthcare professionals.</p></article>
+        <article class="value-card"><span class="value-number">05</span><h3>Privacy and respect</h3><p>We take a careful approach to personal information and encourage people to use appropriate channels when sharing sensitive details.</p></article>
+        <article class="value-card"><span class="value-number">06</span><h3>Collaboration</h3><p>We believe better pathways depend on constructive relationships with professionals and healthcare organisations.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section soft" id="commitment">
+    <div class="wrap commitment-grid">
+      <div>
+        <span class="about-kicker">Our commitment</span>
+        <div class="about-heading" style="margin-bottom:0">
+          <h2>Useful guidance. Honest boundaries.</h2>
+          <p>Trust is built by being clear about the role a service plays. ClinicConsilium is intended to support healthcare navigation and coordination; it is not a substitute for clinical judgement, emergency response or a direct relationship with a care provider.</p>
+        </div>
+      </div>
+      <div>
+        <div class="commitment-panel">
+          <h3>What this means in practice</h3>
+          <ul class="commitment-list">
+            <li>We distinguish live information and services from those still in preparation.</li>
+            <li>We do not present the platform as a provider of diagnosis or treatment.</li>
+            <li>People should confirm provider credentials, availability and fees directly.</li>
+            <li>Urgent or emergency medical needs should be taken to an appropriate emergency service.</li>
+          </ul>
+        </div>
+        <p class="phase-note"><strong>Where we are today:</strong> ClinicConsilium is in development. The public website currently provides information, educational content, general enquiries and opportunities to register partnership interest. Patient accounts and the wider care services are not yet available.</p>
+        <a class="about-btn secondary" href="safety.html">Read our safety guidance <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-cta">
+    <div class="wrap">
+      <div class="about-cta-inner">
+        <div><h2>Help us shape clearer healthcare pathways.</h2><p>Questions, feedback and expressions of interest from healthcare professionals and organisations are welcome.</p></div>
+        <a class="about-btn" href="contact.html">Contact our team <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand"><img src="assets/clinicconsilium-logo-optimized.png" alt="ClinicConsilium"><p>Building clearer pathways to healthcare in Nigeria and across Africa.</p></div>
+      <div class="footer-col"><strong>Explore</strong><a href="services.html">Care pathways</a><a href="insights.html">Health information</a><a href="how-it-works.html">How it works</a><a href="status.html">Platform status</a></div>
+      <div class="footer-col"><strong>Connect</strong><a href="providers.html">For professionals</a><a href="hospital-partnerships.html">For hospitals & clinics</a><a href="international-care.html">International care</a><a href="contact.html">Contact & enquiries</a></div>
+      <div class="footer-col"><strong>About</strong><a href="about.html">Our approach</a><a href="trust-security.html">Trust & security</a><a href="safety.html">Safety</a><a href="faq.html">FAQs</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> ClinicConsilium. All rights reserved.</span><span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="accessibility.html">Accessibility</a></span></div>
+  </div>
+</footer>
 <script>
-(function(){var btn=document.getElementById('menuToggle'),nav=document.getElementById('mainNav');if(!btn||!nav)return;btn.addEventListener('click',function(){var open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));btn.setAttribute('aria-label',open?'Close navigation':'Open navigation')});nav.addEventListener('click',function(e){if(e.target.closest('a')){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Open navigation')}})})();
-</script><script src="assets/design.js" defer></script></body></html>
+(function(){
+  var button=document.querySelector('.menu-toggle');
+  var nav=document.getElementById('primaryNav');
+  if(button&&nav){
+    button.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      button.setAttribute('aria-expanded',String(open));
+      button.setAttribute('aria-label',open?'Close navigation':'Open navigation');
+    });
+    nav.querySelectorAll('a').forEach(function(link){
+      link.addEventListener('click',function(){
+        nav.classList.remove('open');
+        button.setAttribute('aria-expanded','false');
+        button.setAttribute('aria-label','Open navigation');
+      });
+    });
+  }
+  var year=document.getElementById('year');
+  if(year)year.textContent=String(new Date().getFullYear());
+})();
+</script>
+</body>
+</html>
