@@ -7,7 +7,9 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_URL = os.environ.get("CLINICCONSILIUM_TEST_URL", "http://127.0.0.1:4173")
-APP_SHELL_EXCEPTIONS = {"/", "/app.html"}  # Homepage and app view use dedicated navigation shells.\n\nEXPECTED_MENU = [
+APP_SHELL_EXCEPTIONS = {"/", "/app.html"}  # Homepage and app view use dedicated navigation shells.
+
+EXPECTED_MENU = [
     ("index.html", "Home"), ("services.html", "Services"),
     ("how-it-works.html", "How it works"), ("providers.html", "For providers"),
     ("international-care.html", "International care"), ("about.html", "About"),
