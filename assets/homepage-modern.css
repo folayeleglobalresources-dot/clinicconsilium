@@ -91,3 +91,13 @@ footer .disclaimer,.footer .disclaimer{margin:0 0 18px!important;padding:12px 14
 }
 
 .hero h1{letter-spacing:-.045em!important}.section h2,.last-call h2{letter-spacing:-.04em!important}.footer{border-image:none!important}
+
+
+/* Ensure the official ClinicConsilium mark is a clear, visible footer brand element. */
+footer .foot-brand img,footer .footer-brand img,.footer .foot-brand img,.footer .footer-brand img{
+ display:block!important;width:auto!important;height:auto!important;max-width:196px!important;max-height:58px!important;
+ object-fit:contain!important;object-position:left center!important;padding:10px 14px!important;
+ background:#FFFFFF!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:12px!important;
+ box-sizing:content-box!important;margin:0 0 15px!important;
+}
+footer .foot-brand,footer .footer-brand{align-self:start!important}

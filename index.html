@@ -46,6 +46,30 @@ html { zoom: 0.9; }
 .hero .eyebrow{color:#DDF28C!important}
 .hero .eyebrow:before{background:#DDF28C!important}
 
+
+/* Ensure the official ClinicConsilium mark is a clear, visible footer brand element. */
+footer .foot-brand img,footer .footer-brand img,.footer .foot-brand img,.footer .footer-brand img{
+ display:block!important;width:auto!important;height:auto!important;max-width:196px!important;max-height:58px!important;
+ object-fit:contain!important;object-position:left center!important;padding:10px 14px!important;
+ background:#FFFFFF!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:12px!important;
+ box-sizing:content-box!important;margin:0 0 15px!important;
+}
+footer .foot-brand,footer .footer-brand{align-self:start!important}
+
+/* Landing hero: center the complete message and actions over the background photograph. */
+.hero{display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important}
+.hero .hero-grid{display:flex!important;align-items:center!important;justify-content:center!important;
+ width:min(100% - 48px,1200px)!important;min-height:inherit;margin-inline:auto!important}
+.hero .hero-content{display:flex!important;flex-direction:column!important;align-items:center!important;
+ justify-content:center!important;text-align:center!important;width:min(100%,820px)!important;margin-inline:auto!important}
+.hero .eyebrow{margin-inline:auto!important}
+.hero h1,.hero .hero-copy{max-width:800px!important;text-align:center!important}
+.hero .hero-copy{margin-inline:auto!important}
+.hero .actions{display:flex!important;align-items:center!important;justify-content:center!important;
+ flex-wrap:wrap!important;margin-inline:auto!important}
+.hero .hero-note{justify-content:center!important;text-align:center!important}
+@media(max-width:700px){.hero .hero-grid{width:calc(100% - 36px)!important}.hero h1{font-size:clamp(38px,10vw,54px)!important}}
+
 </style>
 </head>
 <body>
