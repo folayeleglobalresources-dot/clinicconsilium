@@ -40,15 +40,13 @@
     .about-btn:hover{transform:translateY(-2px)}
     .about-btn.primary{background:#075E45;color:#fff}
     .about-btn.secondary{background:#fff;border:1px solid #CFE0D5;color:#064532}
-    .about-visual{position:relative;min-height:390px;display:grid;place-items:center}
-    .about-orbit{position:absolute;width:min(100%,390px);aspect-ratio:1;border:1px solid #AFCFBD;border-radius:50%}
-    .about-orbit:before,.about-orbit:after{content:"";position:absolute;border:1px solid #C8DED1;border-radius:50%}
-    .about-orbit:before{inset:12%}.about-orbit:after{inset:25%}
-    .about-core{position:relative;z-index:1;width:190px;aspect-ratio:1;border-radius:42px;display:grid;place-items:center;text-align:center;padding:22px;background:linear-gradient(145deg,#087653,#043D2E);box-shadow:0 24px 55px #06453230;color:#fff}
-    .about-core strong{font:800 22px/1.1 Manrope,sans-serif;letter-spacing:-.04em}
-    .about-core span{display:block;margin-top:9px;color:#DDF28C;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-    .orbit-tag{position:absolute;z-index:2;padding:10px 14px;border:1px solid #D8E6DE;border-radius:12px;background:#fff;box-shadow:0 10px 28px #043D2E10;color:#234638;font-size:12px;font-weight:800}
-    .orbit-tag.one{top:8%;left:2%}.orbit-tag.two{right:-1%;top:32%}.orbit-tag.three{bottom:8%;left:12%}
+    .about-visual{position:relative;min-height:390px;display:flex;align-items:center;justify-content:center}
+    .about-photo-frame{position:relative;width:100%;max-width:500px;aspect-ratio:4/4.35;margin:0;overflow:hidden;border-radius:28px;background:#DCEBE2;box-shadow:0 28px 70px #043D2E20}
+    .about-photo-frame:before{content:"";position:absolute;inset:0;z-index:1;border:1px solid #FFFFFF70;border-radius:inherit;pointer-events:none}
+    .about-photo-frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+    .about-photo-note{position:absolute;z-index:2;left:20px;right:20px;bottom:20px;padding:17px 19px;border:1px solid #FFFFFF80;border-radius:16px;background:#FFFFFFF0;box-shadow:0 12px 32px #043D2E18;backdrop-filter:blur(12px)}
+    .about-photo-note strong{display:block;color:#043D2E;font:800 16px/1.3 Manrope,sans-serif}
+    .about-photo-note span{display:block;margin-top:5px;color:#52685E;font-size:12px;line-height:1.5}
     .about-section{padding:clamp(58px,7vw,88px) 0}
     .about-section.soft{background:#F5F9F6}
     .about-section.dark{background:#043D2E;color:#fff}
@@ -82,8 +80,8 @@
     .about-cta h2{margin:0 0 9px;color:#fff;font:800 clamp(25px,3vw,36px)/1.2 Manrope,sans-serif;letter-spacing:-.04em}
     .about-cta p{max-width:660px;margin:0;color:#D6E8DE;font-size:14px;line-height:1.7}
     .about-cta .about-btn{flex-shrink:0;background:#DDF28C;color:#043D2E}
-    @media(max-width:850px){.about-hero-grid{grid-template-columns:1fr;gap:22px}.about-visual{min-height:330px}.about-orbit{width:310px}.values-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.commitment-grid{gap:24px}}
-    @media(max-width:600px){.about-page .wrap{width:calc(100% - 32px)}.about-hero{padding:48px 0 42px}.about-lead{font-size:15px}.about-visual{min-height:290px}.about-orbit{width:270px}.about-core{width:150px;border-radius:32px}.about-core strong{font-size:19px}.orbit-tag{font-size:10px;padding:8px 10px}.orbit-tag.two{right:0}.about-section{padding:54px 0}.purpose-grid,.values-grid,.commitment-grid{grid-template-columns:1fr}.purpose-card{min-height:0;padding:24px}.purpose-card h3{font-size:24px}.about-cta{padding-bottom:48px}.about-cta-inner{padding:27px;align-items:flex-start;flex-direction:column}}
+    @media(max-width:850px){.about-hero-grid{grid-template-columns:1fr;gap:22px}.about-visual{min-height:0}.about-photo-frame{max-width:560px;aspect-ratio:16/10}.values-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.commitment-grid{gap:24px}}
+    @media(max-width:600px){.about-page .wrap{width:calc(100% - 32px)}.about-hero{padding:48px 0 42px}.about-lead{font-size:15px}.about-photo-frame{aspect-ratio:4/4.1;border-radius:21px}.about-photo-note{left:12px;right:12px;bottom:12px;padding:13px 15px}.about-photo-note strong{font-size:14px}.about-section{padding:54px 0}.purpose-grid,.values-grid,.commitment-grid{grid-template-columns:1fr}.purpose-card{min-height:0;padding:24px}.purpose-card h3{font-size:24px}.about-cta{padding-bottom:48px}.about-cta-inner{padding:27px;align-items:flex-start;flex-direction:column}}
     @media(prefers-reduced-motion:reduce){.about-btn{transition:none}}
   </style>
 </head>
@@ -105,12 +103,14 @@
           <a class="about-btn secondary" href="how-it-works.html">How it works <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="about-visual" aria-label="Clarity, connection and coordination at the centre of our approach">
-        <div class="about-orbit" aria-hidden="true"></div>
-        <span class="orbit-tag one">Clear information</span>
-        <span class="orbit-tag two">Connected pathways</span>
-        <span class="orbit-tag three">People first</span>
-        <div class="about-core"><div><strong>Care, made clearer.</strong><span>Nigeria first · Africa outlook</span></div></div>
+      <div class="about-visual">
+        <figure class="about-photo-frame">
+          <img src="https://images.unsplash.com/photo-1758691463110-697a814b2033?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=1400" alt="Two doctors reviewing a brain scan together in a clinical setting" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption class="about-photo-note">
+            <strong>Better care starts with people.</strong>
+            <span>Bringing clinical knowledge and clearer decisions closer to the people who need care.</span>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -228,46 +228,24 @@
 </footer>
 <script>
 (function(){
-  var button=document.querySelector('.menu-toggle');
-  var nav=document.getElementById('primaryNav');
+  var button=document.querySelector('.menu');
+  var nav=document.querySelector('.links');
   if(button&&nav){
     button.addEventListener('click',function(){
       var open=nav.classList.toggle('open');
       button.setAttribute('aria-expanded',String(open));
       button.setAttribute('aria-label',open?'Close navigation':'Open navigation');
+      button.textContent=open?'×':'☰';
     });
-    nav.querySelectorAll('a').forEach(function(link){
-      link.addEventListener('click',function(){
+    nav.addEventListener('click',function(event){
+      if(event.target.closest('a')){
         nav.classList.remove('open');
         button.setAttribute('aria-expanded','false');
         button.setAttribute('aria-label','Open navigation');
-      });
+        button.textContent='☰';
+      }
     });
   }
-  var year=document.getElementById('year');
-  if(year)year.textContent=String(new Date().getFullYear());
-})();
-</script>
-</body>
-</html><script>
-(function(){
-  var button=document.querySelector('.menu');
-  var nav=document.querySelector('.links');
-  if(!button||!nav)return;
-  button.addEventListener('click',function(){
-    var open=nav.classList.toggle('open');
-    button.setAttribute('aria-expanded',String(open));
-    button.setAttribute('aria-label',open?'Close navigation':'Open navigation');
-    button.textContent=open?'×':'☰';
-  });
-  nav.addEventListener('click',function(event){
-    if(event.target.closest('a')){
-      nav.classList.remove('open');
-      button.setAttribute('aria-expanded','false');
-      button.setAttribute('aria-label','Open navigation');
-      button.textContent='☰';
-    }
-  });
   var year=document.getElementById('year');
   if(year)year.textContent=String(new Date().getFullYear());
 })();
