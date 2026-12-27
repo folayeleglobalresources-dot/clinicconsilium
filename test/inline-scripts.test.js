@@ -48,8 +48,6 @@ test('all inline JavaScript in root HTML files parses successfully', async (t) =
         ? code.replace(/^\s*import\s+(?:[^'";]*?\s+from\s*)?['"][^'"]+['"]\s*;?\s*/gm, '')
         : code;
       const compilableCode = isModule ? '(async () => {\n' + moduleBody + '\n})()' : code;
-        : code;
-      const compilableCode = isModule ? `(async () => {\\n${moduleBody}\\n})()` : code;
 
       checkedScripts += 1;
       await t.test(`${file} inline script #${checkedScripts}`, () => {
