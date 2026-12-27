@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_URL = os.environ.get("CLINICCONSILIUM_TEST_URL", "http://127.0.0.1:4173")
-EXPECTED_MENU = [
+APP_SHELL_EXCEPTIONS = {"/", "/app.html"}  # Homepage and app view use dedicated navigation shells.\n\nEXPECTED_MENU = [
     ("index.html", "Home"), ("services.html", "Services"),
     ("how-it-works.html", "How it works"), ("providers.html", "For providers"),
     ("international-care.html", "International care"), ("about.html", "About"),
@@ -95,11 +95,19 @@ class PublicSiteSmokeTests(unittest.TestCase):
                     if logo.count() == 0 or not logo.evaluate_all(
                         "els => els.some(img => img.complete && img.naturalWidth > 0)"):
                         problems.append(f"{width}px {path}: official logo missing or broken")
-                    menu = page.locator("nav.links a").evaluate_all(
-                        "els => els.map(a => [a.getAttribute('href'), a.textContent.trim().replace(/\\s+/g, ' ')])")
-                    if menu != [list(item) for item in EXPECTED_MENU]:
-                        problems.append(f"{width}px {path}: header menu differs from standard: {menu}")
-                    if width == 390:
+                    if path == "/":
+                        if page.locator(".side-nav a").count() < 4:
+                            problems.append(f"{width}px {path}: homepage navigation shell missing")
+                    elif path == "/app.html":
+                        shell_nav = page.locator(".rail a") if width == 1360 else page.locator("nav.tab a")
+                        if shell_nav.count() < 5:
+                            problems.append(f"{width}px {path}: app navigation shell missing")
+                    else:
+                        menu = page.locator("nav.links a").evaluate_all(
+                            "els => els.map(a => [a.getAttribute('href'), a.textContent.trim().replace(/\\s+/g, ' ')])")
+                        if menu != [list(item) for item in EXPECTED_MENU]:
+                            problems.append(f"{width}px {path}: header menu differs from standard: {menu}")
+                    if width == 390 and path not in APP_SHELL_EXCEPTIONS:
                         toggle, nav = page.locator("button.menu"), page.locator("nav.links")
                         if toggle.count() != 1:
                             problems.append(f"{width}px {path}: standard mobile menu toggle missing")
@@ -110,6 +118,12 @@ class PublicSiteSmokeTests(unittest.TestCase):
                             toggle.click()
                             if nav.is_visible():
                                 problems.append(f"{width}px {path}: mobile menu did not close")
+                    elif width == 390 and path == "/":
+                        if not page.locator(".bottom-nav").is_visible():
+                            problems.append(f"{width}px {path}: homepage bottom navigation missing")
+                    elif width == 390 and path == "/app.html":
+                        if not page.locator("nav.tab").is_visible():
+                            problems.append(f"{width}px {path}: app bottom navigation missing")
                     overflow = page.evaluate("""() => {
                       const width = window.innerWidth;
                       const offenders = Array.from(document.querySelectorAll('body *')).map(el => {
