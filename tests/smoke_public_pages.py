@@ -98,8 +98,10 @@ class PublicSiteSmokeTests(unittest.TestCase):
                         "els => els.some(img => img.complete && img.naturalWidth > 0)"):
                         problems.append(f"{width}px {path}: official logo missing or broken")
                     if path == "/":
-                        if page.locator(".side-nav a").count() < 4:
-                            problems.append(f"{width}px {path}: homepage navigation shell missing")
+                        if page.locator(".primary-nav a").count() < 5:
+                            problems.append(f"{width}px {path}: landing-page navigation missing")
+                        if page.locator("h1").count() != 1 or page.locator(".hero-image img").count() != 1:
+                            problems.append(f"{width}px {path}: landing-page hero content missing")
                     elif path == "/app.html":
                         shell_nav = page.locator(".rail a") if width == 1360 else page.locator("nav.tab a")
                         if shell_nav.count() < 5:
@@ -121,8 +123,16 @@ class PublicSiteSmokeTests(unittest.TestCase):
                             if nav.is_visible():
                                 problems.append(f"{width}px {path}: mobile menu did not close")
                     elif width == 390 and path == "/":
-                        if not page.locator(".bottom-nav").is_visible():
-                            problems.append(f"{width}px {path}: homepage bottom navigation missing")
+                        toggle, nav = page.locator("button.menu-toggle"), page.locator("nav.primary-nav")
+                        if toggle.count() != 1:
+                            problems.append(f"{width}px {path}: landing-page mobile menu toggle missing")
+                        else:
+                            toggle.click()
+                            if not nav.is_visible():
+                                problems.append(f"{width}px {path}: landing-page mobile menu did not open")
+                            toggle.click()
+                            if nav.is_visible():
+                                problems.append(f"{width}px {path}: landing-page mobile menu did not close")
                     elif width == 390 and path == "/app.html":
                         if not page.locator("nav.tab").is_visible():
                             problems.append(f"{width}px {path}: app bottom navigation missing")
