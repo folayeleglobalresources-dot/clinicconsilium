@@ -1,0 +1,138 @@
+/* ClinicConsilium unified application experience — shared by public pages and every dashboard. */
+:root{color-scheme:light;--cc-primary:#075E45;--cc-primary-dark:#043D2E;--cc-accent:#0B8060;--cc-mint:#E8F3ED;--cc-tint:#F2F8F5;--cc-surface:#FFFFFF;--cc-page:#F6FAF8;--cc-text:#102B24;--cc-muted:#52685E;--cc-line:#D8E6DE;--cc-shadow:0 12px 32px rgba(4,61,46,.07);--cc-shadow-hover:0 18px 42px rgba(4,61,46,.12);--cc-radius:20px;--cc-radius-sm:14px;--cc-focus:0 0 0 3px rgba(11,128,96,.2)}
+html{scroll-behavior:smooth;scroll-padding-top:96px}body{color:var(--cc-text);background:var(--cc-page);font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4,h5,h6{color:var(--cc-primary-dark);font-family:Manrope,Inter,Arial,sans-serif;letter-spacing:-.035em}p,li,label,small{line-height:1.65}a{color:var(--cc-primary)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:0;box-shadow:var(--cc-focus)}button,input,select,textarea{font:inherit}
+button,.button,.btn,[role=button]{border-radius:12px;transition:background-color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease}button:hover,.button:hover,.btn:hover,[role=button]:hover{transform:translateY(-1px)}
+input,select,textarea{max-width:100%;border:1px solid var(--cc-line);border-radius:12px;background:#fff;color:var(--cc-text);min-height:44px;padding:10px 13px}input::placeholder,textarea::placeholder{color:#81948A;opacity:1}img{max-width:100%}hr{border:0;border-top:1px solid var(--cc-line)}
+.header,.site-header,header.header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--cc-line);box-shadow:0 6px 24px rgba(4,61,46,.045);backdrop-filter:blur(16px)}.nav,.navbar{color:var(--cc-text)}
+.links a,.nav a{color:#28463A;text-decoration:none;font-weight:650}.links a:hover,.nav a:hover,.links a[aria-current=page]{color:var(--cc-primary)}.eyebrow,.kicker{color:var(--cc-primary);letter-spacing:.12em}
+.hero{color:var(--cc-text)}.hero h1,.hero h2{color:var(--cc-primary-dark)}.hero p,.hero-copy{color:var(--cc-muted)}.section,.content-section{color:var(--cc-text)}.section.tint,.section.white,.tint{background:var(--cc-tint)}.section-head p,.section p{color:var(--cc-muted)}
+.card,.path,.feature-card,.resource-card,.insight-card,.service-card,.info-card,.faq-item,.contact-card{border:1px solid var(--cc-line);border-radius:var(--cc-radius);background:var(--cc-surface);box-shadow:var(--cc-shadow);color:var(--cc-text);transition:box-shadow .2s ease,border-color .2s ease,transform .2s ease}
+.card:hover,.path:hover,.feature-card:hover,.resource-card:hover,.insight-card:hover,.service-card:hover,.info-card:hover{border-color:#B8D4C5;box-shadow:var(--cc-shadow-hover);transform:translateY(-2px)}.card p,.path p,.feature-card p,.resource-card p{color:var(--cc-muted)}
+.button.primary,.btn.primary,.btn.dark,.button-primary,.primary-action{background:var(--cc-primary);border:1px solid var(--cc-primary);color:#fff}.button.primary:hover,.btn.primary:hover,.btn.dark:hover,.button-primary:hover,.primary-action:hover{background:var(--cc-primary-dark);border-color:var(--cc-primary-dark)}.button.secondary,.btn.outline,.btn.light,.button-secondary{background:#fff;border:1px solid var(--cc-line);color:var(--cc-primary-dark)}
+.badge,.pill,.tag{border-radius:999px}.status,.status-pill{font-weight:700}.notice,.callout{border:1px solid var(--cc-line);border-radius:var(--cc-radius-sm);background:var(--cc-tint);color:var(--cc-text)}
+table{border-collapse:separate;border-spacing:0;overflow:hidden;border:1px solid var(--cc-line);border-radius:14px;background:#fff}th{background:var(--cc-tint);color:var(--cc-primary-dark);font-weight:750}td,th{padding:12px 14px;border-bottom:1px solid var(--cc-line);text-align:left}tr:last-child td{border-bottom:0}
+footer{background:var(--cc-primary-dark);color:#fff}footer a{color:#D7E9DF}
+.app-shell,.app,.shell{color:var(--cc-text)}.app-shell{background:var(--cc-page)}.app-shell .workspace,.app .workspace,.shell .workspace{background:var(--cc-page)}
+.app-shell aside.sidebar,.app aside.sidebar,.shell aside.sidebar,.shell aside#adminSidebar{background:#fff;border-right:1px solid var(--cc-line);box-shadow:8px 0 28px rgba(4,61,46,.035)}.app-shell .brand,.app .brand,.shell .brand{color:var(--cc-primary-dark)}
+.side-nav a,.side-nav button,.sidebar nav a,.sidebar nav button,#adminSidebar a,#adminSidebar button{color:#52685E;border-radius:12px;transition:background .18s ease,color .18s ease}
+.side-nav a:hover,.side-nav button:hover,.sidebar nav a:hover,.sidebar nav button:hover,.side-nav .active,.sidebar nav .active,#adminSidebar a.active{color:var(--cc-primary);background:var(--cc-mint)}.side-nav .active:before,.sidebar nav .active:before{background:var(--cc-primary)}
+.app-shell .main,.app .main,.shell .main{background:var(--cc-page);color:var(--cc-text)}.topbar,.top-bar,.app-topbar{background:rgba(255,255,255,.92);border-bottom:1px solid var(--cc-line);backdrop-filter:blur(14px)}
+.content,.dashboard-content,.page-content{color:var(--cc-text)}.page-head h1,.page-head h2,.section-heading h2,.panel-head h2{color:var(--cc-primary-dark)}
+.panel,.section-panel,.patient-panel,.professional-pane,.feature,.resource,.directory-card,.credential-card,.patient-action-card,.panel-card{background:#fff;border:1px solid var(--cc-line);border-radius:var(--cc-radius);box-shadow:var(--cc-shadow);color:var(--cc-text)}
+.panel p,.section-panel p,.patient-panel p,.professional-pane p,.resource p{color:var(--cc-muted)}.panel-head,.panel-header,.patient-panel-head{border-bottom:1px solid #EAF1ED}
+.notice,.notice-box,.callout{background:#F2F8F5;border-color:#D8E6DE;color:var(--cc-text)}.status,.status-pill,.tag,.mini-pill{border-radius:999px}
+.primary,.primary-button,.action-button,.button.primary{background:var(--cc-primary);color:#fff;border-color:var(--cc-primary)}.secondary,.secondary-button{background:#fff;color:var(--cc-primary-dark);border:1px solid var(--cc-line)}
+.empty,.patient-empty,.inbox-empty,.detail-placeholder{background:#F8FBF9;border:1px dashed #C8DCCF;border-radius:16px;color:var(--cc-muted)}
+.feature-icon,.resource-icon,.action-icon,.directory-icon,.module-icon,.nav-icon{color:var(--cc-primary);background:var(--cc-mint);border-radius:14px}.preview-pill{background:#EAF4EE;color:var(--cc-primary);border:1px solid #D2E5D9}.topline{background:var(--cc-primary-dark)}
+@media(max-width:760px){body{font-size:15px}.card,.path,.feature-card,.resource-card,.insight-card,.service-card,.info-card,.panel,.section-panel,.patient-panel,.professional-pane,.feature,.resource,.directory-card,.credential-card,.patient-action-card{border-radius:17px}input,select,textarea,button,.button,.btn{min-height:44px}.section{scroll-margin-top:72px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* --- Unified mobile-app visual system: second pass --- */
+:root{
+ --navy:var(--cc-primary-dark);--navy-2:var(--cc-primary);--teal:var(--cc-accent);
+ --plum:var(--cc-primary-dark);--plum2:var(--cc-accent);--coral:var(--cc-accent);
+ --ivory:var(--cc-page);--paper:var(--cc-surface);--ink:var(--cc-text);
+ --muted:var(--cc-muted);--line:var(--cc-line);--lav:var(--cc-mint);
+ --lavink:var(--cc-primary);--coralsoft:var(--cc-mint);--sage:var(--cc-mint);
+ --sageink:var(--cc-primary);--bg:var(--cc-page);--pale:var(--cc-tint);
+ --soft:var(--cc-tint);--deep:var(--cc-primary-dark);--green:var(--cc-primary);
+ --accent:var(--cc-accent);--shadow:var(--cc-shadow);--radius:var(--cc-radius);
+}
+body{font-family:Inter,"DM Sans",Arial,sans-serif;background:var(--cc-page);color:var(--cc-text)}
+h1,h2,h3,h4,h5,h6{font-family:Manrope,Inter,"DM Sans",Arial,sans-serif;color:var(--cc-primary-dark);letter-spacing:-.035em}
+p,li,label,small{color:inherit}
+button,input,select,textarea{font-family:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[role=button]:focus-visible{outline:3px solid rgba(11,128,96,.3)!important;outline-offset:2px!important;box-shadow:none!important}
+.topline{background:var(--cc-primary-dark)!important;color:#EAF5EF!important}
+.topline strong{color:#CBE8D8!important}
+.announcement,.top,.topline{border-color:var(--cc-line)}
+/* Public site: one navigation, hero, card and form language across every information page. */
+header:not(.account-head),.header,.site-header{background:rgba(255,255,255,.96)!important;color:var(--cc-text)!important;border-bottom:1px solid var(--cc-line)!important;box-shadow:0 5px 22px rgba(4,61,46,.045)!important}
+header:not(.account-head) .nav a,header:not(.account-head) .links a,.header .links a,.site-header a{color:#28463A}
+header:not(.account-head) .nav a:hover,header:not(.account-head) .links a:hover,.header .links a:hover{color:var(--cc-primary)}
+header .menu,.header .menu,.account-head .menu{border:1px solid var(--cc-line)!important;background:#fff!important;color:var(--cc-primary-dark)!important;border-radius:12px!important}
+.hero,.hero-grid,.hero-content{color:var(--cc-text)}
+.hero h1,.hero h2,.hero h3{color:var(--cc-primary-dark)!important}
+.hero-copy,.hero p,.lead,.section-head p,.provider-head p{color:var(--cc-muted)}
+.eyebrow,.kicker,.section-label{color:var(--cc-primary)!important}
+.button,.btn,.button.primary,.button.secondary,.btn.primary,.btn.dark,.btn.light,.btn.outline,.btn.secondary{min-height:44px;border-radius:14px;font-weight:700;letter-spacing:0}
+.button.primary,.btn.primary,.btn.dark{background:var(--cc-primary)!important;border:1px solid var(--cc-primary)!important;color:#fff!important}
+.button.primary:hover,.btn.primary:hover,.btn.dark:hover{background:var(--cc-primary-dark)!important}
+.button.secondary,.btn.secondary,.btn.light,.btn.outline{background:#fff!important;border:1px solid var(--cc-line)!important;color:var(--cc-primary-dark)!important}
+.card,.path,.feature-card,.resource-card,.insight-card,.service-card,.info-card,.faq-item,.contact-card,.service,.feature,.resource,.step-card,.provider-card,.partner-card,.legal-card,.content-card{
+ background:#fff;border:1px solid var(--cc-line);border-radius:var(--cc-radius);box-shadow:var(--cc-shadow);color:var(--cc-text)
+}
+.card h2,.card h3,.path h2,.path h3,.feature-card h3,.service-card h3,.info-card h3{color:var(--cc-primary-dark)}
+.card p,.path p,.feature-card p,.service-card p,.info-card p{color:var(--cc-muted)}
+input,select,textarea{background:#fff!important;color:var(--cc-text)!important;border:1px solid var(--cc-line)!important;border-radius:13px!important;min-height:46px}
+input::placeholder,textarea::placeholder{color:#82958B!important;opacity:1}
+label{color:var(--cc-text)}
+footer{background:var(--cc-primary-dark)!important;color:#fff!important}
+footer p,footer small{color:#D6E8DE!important}footer a{color:#E8F4ED!important}
+/* All dashboard shells share the same light canvas, compact app navigation and green action language. */
+.app,.app-shell,.shell,.workspace{color:var(--cc-text)!important;background:var(--cc-page)!important}
+.app,.shell{background:var(--cc-page)!important}
+.app>aside.sidebar,.workspace>aside.sidebar,.app-shell aside.sidebar,.shell>aside,.shell>aside#adminSidebar{
+ background:#fff!important;color:var(--cc-text)!important;border-right:1px solid var(--cc-line)!important;
+ box-shadow:8px 0 28px rgba(4,61,46,.035)!important
+}
+.app>aside.sidebar .brand img,.workspace>aside.sidebar .brand img,.shell>aside .brand img,.shell>aside#adminSidebar .brand img{filter:none!important}
+.app>aside.sidebar .brandfallback,.shell>aside .brandfallback{color:var(--cc-primary-dark)!important}
+.app>aside.sidebar .brandfallback span,.shell>aside .brandfallback span{color:var(--cc-accent)!important}
+.side-label,.nav-label,.nav-caption{color:#789086!important}
+.side-nav a,.side-nav button,.sidebar nav a,.sidebar nav button,.nav a,.shell>aside .nav a,#adminSidebar a,#adminSidebar button{
+ color:#52685E!important;border-radius:12px!important;transition:background .18s ease,color .18s ease!important
+}
+.side-nav a:hover,.side-nav button:hover,.sidebar nav a:hover,.sidebar nav button:hover,.side-nav a.active,.side-nav button.active,.sidebar nav .active,.nav a:hover,.nav a.active,.shell>aside .nav a.active,#adminSidebar a.active,#adminSidebar button.active{
+ color:var(--cc-primary-dark)!important;background:var(--cc-mint)!important;box-shadow:none!important
+}
+.side-nav a.active,.side-nav button.active,.sidebar nav .active{box-shadow:inset 3px 0 var(--cc-primary)!important}
+.nav-icon,.feature-icon,.resource-icon,.action-icon,.directory-icon,.module-icon{
+ color:var(--cc-primary)!important;background:var(--cc-mint)!important;border-radius:11px!important
+}
+.main,.main-content,.content,.dashboard-content,.page-content{color:var(--cc-text)!important;background:var(--cc-page)!important}
+.topbar,.top-bar,.app-topbar{background:rgba(255,255,255,.96)!important;color:var(--cc-text)!important;border-bottom:1px solid var(--cc-line)!important;box-shadow:0 4px 18px rgba(4,61,46,.035)!important}
+.crumb,.page-context{color:var(--cc-muted)!important}.crumb strong,.page-context strong{color:var(--cc-primary-dark)!important}
+.page-head h1,.page-head h2,.page-head h3,.section-heading h2,.panel-head h2,.panel-header h2{color:var(--cc-primary-dark)!important}
+.panel,.section-panel,.patient-panel,.professional-pane,.feature,.resource,.directory-card,.credential-card,.patient-action-card,.panel-card,.stat-card,.metric-card,.kpi-card,.chart-card,.table-card,.quick-card,.summary-card,.activity-card,.data-card,.case-card,.medicine-card,.facility-card{
+ background:#fff!important;border:1px solid var(--cc-line)!important;border-radius:var(--cc-radius)!important;box-shadow:var(--cc-shadow)!important;color:var(--cc-text)!important
+}
+.panel p,.section-panel p,.patient-panel p,.professional-pane p,.resource p,.stat-card p,.metric-card p{color:var(--cc-muted)}
+.panel-head,.panel-header,.patient-panel-head{border-bottom:1px solid #EAF1ED!important}
+.primary,.primary-button,.action-button,.button.primary,.btn-primary{background:var(--cc-primary)!important;color:#fff!important;border-color:var(--cc-primary)!important}
+.secondary,.secondary-button,.btn-secondary{background:#fff!important;color:var(--cc-primary-dark)!important;border:1px solid var(--cc-line)!important}
+.preview-pill,.preview-tag,.preview-badge{background:#FFF7E8!important;color:#76551B!important;border:1px solid #EAD9B4!important}
+.notice,.notice-box,.callout,.empty,.patient-empty,.inbox-empty,.detail-placeholder{background:var(--cc-tint)!important;border:1px solid var(--cc-line)!important;color:var(--cc-text)!important;border-radius:var(--cc-radius-sm)!important}
+table{background:#fff!important;border-color:var(--cc-line)!important;color:var(--cc-text)!important}
+th{background:var(--cc-tint)!important;color:var(--cc-primary-dark)!important}td{color:var(--cc-text)!important}
+/* Desktop is the expanded version of the same mobile-first app shell. */
+@media(min-width:1101px){
+ .app,.shell,.workspace{grid-template-columns:250px minmax(0,1fr)!important}
+ .content,.dashboard-content,.page-content{padding:clamp(22px,2.8vw,40px)!important;max-width:1560px!important}
+ .topbar{padding-inline:clamp(22px,3vw,42px)!important}
+}
+@media(max-width:1100px){
+ .app,.shell,.workspace{grid-template-columns:220px minmax(0,1fr)!important}
+}
+@media(max-width:900px){
+ .app,.shell,.workspace{grid-template-columns:1fr!important}
+}
+@media(max-width:767px){
+ .app,.shell,.workspace{display:block!important}
+ .app>aside.sidebar,.workspace>aside.sidebar,.app-shell aside.sidebar,.shell>aside,.shell>aside#adminSidebar{
+  background:#fff!important;color:var(--cc-text)!important;box-shadow:0 18px 38px rgba(4,61,46,.12)!important
+ }
+ .topline{padding-inline:12px!important;font-size:9px!important}
+ .topbar{min-height:62px!important;height:auto!important;padding:10px 14px!important}
+ .content,.dashboard-content,.page-content{padding:16px 12px 30px!important}
+ .page-head{gap:12px;flex-wrap:wrap}
+ .panel,.section-panel,.patient-panel,.professional-pane,.stat-card,.metric-card,.kpi-card,.chart-card,.table-card,.quick-card,.summary-card,.activity-card,.data-card{border-radius:17px!important}
+}
+@media(max-width:420px){
+ .content,.dashboard-content,.page-content{padding-inline:10px!important}
+ .top-actions{gap:7px!important}
+ .user-chip small{display:none}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

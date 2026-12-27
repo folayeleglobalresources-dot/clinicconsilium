@@ -258,6 +258,7 @@ footer p,footer a,footer .disclaimer,footer .foot-bottom{color:#E5F0EA!important
 @media(max-width:390px){.content{padding-inline:9px}.coordination-filters{grid-template-columns:1fr}.top-actions .preview-pill{display:none}.user-chip strong{font-size:11px}}
 .coordination-preview:after{content:"PREVIEW";position:fixed;right:18px;bottom:18px;z-index:50;pointer-events:none;transform:rotate(-16deg);font:800 48px Manrope,Arial,sans-serif;letter-spacing:.12em;color:rgba(4,61,46,.10)}
 </style>
+  <link rel="stylesheet" href="assets/app-experience.css">
 </head>
 <body class="coordination-preview"><div class="topline"><span>ClinicConsilium · Trusted Healthcare. Without Borders.</span><strong>PREVIEW WORKSPACE · SAMPLE DATA</strong></div><div class="app"><aside class="sidebar" id="sidebar"><a class="brand" href="index.html"><img src="assets/clinicconsilium-logo-optimized.png" alt="ClinicConsilium" onerror="this.outerHTML='<span class=&quot;brandfallback&quot;>ClinicConsilium<span>TRUSTED CARE, CONNECTED</span></span>'"></a><div><div class="side-label">YOUR WORKSPACE</div><nav class="side-nav" aria-label="Coordination workspace navigation">
 <button type="button" data-view="overview" class="active"><span class="nav-icon">⌂</span><span>Enquiry board</span></button>
@@ -306,4 +307,5 @@ document.getElementById('drawerAssignment')?.addEventListener('change',event=>{c
 document.querySelectorAll('[data-case-status]').forEach(button=>button.addEventListener('click',()=>{const card=[...document.querySelectorAll('[data-case-card]')].find(x=>x.dataset.ref===drawer?.dataset.activeRef);if(!card)return;const target=document.querySelector('[data-case-column="'+button.dataset.caseStatus+'"] .case-list');if(target){card.dataset.status=button.dataset.caseStatus;card.querySelector('.case-status').textContent=button.textContent;target.appendChild(card);document.getElementById('drawerStatus').textContent=button.textContent;}const t=document.getElementById('toast');t.textContent='Preview only — status change is not saved.';t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2400);}));
 document.addEventListener('keydown',event=>{if(event.key==='Escape')closeDrawer()});})();})();
 </script><link rel="stylesheet" href="assets/dashboard-shell.css">
+<link rel="stylesheet" href="assets/app-experience.css">
 </body></html>

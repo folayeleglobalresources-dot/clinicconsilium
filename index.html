@@ -1,249 +1,98 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ClinicConsilium — Trusted Healthcare. Without Borders.</title>
-<meta name="description" content="ClinicConsilium is building a more connected way to navigate healthcare, bringing health information, care pathways and trusted partners into one place.">
-<meta name="theme-color" content="#043D2E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ClinicConsilium — Your healthcare journey, made clearer</title>
+<meta name="description" content="Explore health information, care pathways and enquiries with ClinicConsilium, a healthcare access and coordination platform being developed in Nigeria.">
+<meta name="theme-color" content="#075E45">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1220px,calc(100% - 48px));margin:auto}
-h1,h2,h3,h4{font-family:Sora,sans-serif;letter-spacing:-.045em;line-height:1.08;margin:0}p{margin:0}.skip{position:absolute;left:-999px;top:10px;background:#fff;padding:12px;z-index:99}.skip:focus{left:12px}
-.announcement{background:#043D2E;color:#d7e8e3;font-size:11px;letter-spacing:.03em}.announcement .wrap{min-height:30px;display:flex;align-items:center;justify-content:space-between;gap:16px}.announcement b{color:var(--lime);font-weight:700}
-.header{position:sticky;top:0;z-index:50;background:#EAF5EFED;backdrop-filter:blur(16px);border-bottom:1px solid #102b3b12}.nav{min-height:68px;display:flex;align-items:center;gap:28px}.brand img{width:155px;height:auto}.links{display:flex;align-items:center;gap:27px;margin-left:auto}.links a{font-size:13px;font-weight:700;color:#40565e;transition:color .2s}.links a:hover{color:var(--teal)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;font-size:14px;font-weight:700;transition:transform .25s var(--ease),box-shadow .25s,background .25s;border:1px solid transparent}.btn:hover{transform:translateY(-3px)}.btn.dark{background:var(--ink);color:white;box-shadow:0 12px 28px #102b3b22}.btn.dark:hover{background:var(--teal)}.btn.light{border-color:#b7c7c0;color:var(--ink);background:transparent}.btn.light:hover{background:white}.btn.lime{background:var(--lime);color:var(--ink)}.nav .btn{min-height:40px;padding:0 16px;font-size:12px}
-.menu{display:none;margin-left:auto;border:1px solid var(--line);background:white;border-radius:50%;width:46px;height:46px;font-size:20px;color:var(--ink)}
-.hero{position:relative;overflow:hidden;padding:66px 0 82px;background:var(--paper)}.hero:before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:var(--mint);filter:blur(1px);opacity:.42;right:-260px;top:-320px}.hero:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:var(--lime);opacity:.25;left:-210px;bottom:-220px}
-.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.02fr .98fr;gap:65px;align-items:center}.kicker{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#25796f}.kicker:before{content:"";width:25px;height:2px;background:var(--teal)}
-h1{font-size:clamp(50px,6.2vw,86px);font-weight:600;max-width:720px;margin:24px 0 25px}.hero h1 span{color:var(--teal)}.hero-copy{max-width:540px;color:#596d73;font-size:18px;line-height:1.7}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 27px}.micro-proof{display:flex;gap:20px;flex-wrap:wrap;color:#63767a;font-size:12px;font-weight:600}.micro-proof span{display:flex;align-items:center;gap:7px}.micro-proof i{width:7px;height:7px;background:var(--teal);border-radius:50%}
-.visual{position:relative;min-width:0}.hero-photo{position:relative;overflow:hidden;border-radius:34px 34px 140px 34px;background:var(--blue);aspect-ratio: .95;box-shadow:var(--shadow)}.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease}.hero-photo img.active{opacity:1}.photo-label{position:absolute;left:22px;bottom:22px;padding:12px 16px;border-radius:15px;background:#102b3be8;color:#fff;font-size:12px;font-weight:600;z-index:2}.photo-label span{display:block;color:var(--lime);font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:3px}
-.orbit-card{position:absolute;z-index:3;background:white;padding:17px 19px;border-radius:18px;box-shadow:0 18px 50px #102b3b20}.orbit-card b{display:block;font:600 13px Sora}.orbit-card small{color:var(--muted);font-size:11px}.orbit-one{left:-35px;top:14%}.orbit-two{right:-22px;bottom:13%;background:var(--lime)}.orbit-icon{display:inline-grid;place-items:center;width:28px;height:28px;background:#e2f7ed;border-radius:9px;color:#147b6c;margin-right:7px}
-.section{padding:104px 0}.section.white{background:#D8EEE5}.section.ink{background:var(--ink);color:#fff}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:44px}.section-head>div{max-width:690px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--teal);font-weight:800}.section h2{font-size:clamp(34px,4.5vw,57px);font-weight:600;margin:14px 0 15px}.section-head p{color:var(--muted);font-size:16px;max-width:460px}.ink .section-head p{color:#afc4c2}.ink .eyebrow{color:var(--lime)}
-.pathways{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.path{position:relative;min-height:260px;border-radius:24px;padding:27px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;transition:transform .3s var(--ease),box-shadow .3s}.path:hover{transform:translateY(-6px);box-shadow:var(--shadow)}.path:nth-child(1){grid-column:span 5;background:var(--blue)}.path:nth-child(2){grid-column:span 4;background:#D8EEE5}.path:nth-child(3){grid-column:span 3;background:#f6e5dc}.path:nth-child(4){grid-column:span 4;background:#E3F1E9}.path:nth-child(5){grid-column:span 8;background:var(--ink);color:white}
-.path-top{display:flex;align-items:center;justify-content:space-between}.path-no{font:600 12px Sora;opacity:.55}.path-icon{width:46px;height:46px;border-radius:15px;background:#ffffffa8;display:grid;place-items:center;font-size:22px}.path h3{font-size:25px;max-width:300px;margin:22px 0 9px}.path p{font-size:13px;color:#53686d;max-width:360px}.path:nth-child(5) p{color:#bfd0cd}.path-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:24px}.status{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:7px 11px;background:#ffffffa6;font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}.status:before{content:"";width:6px;height:6px;border-radius:50%;background:#a0a9a5}.status.live:before{background:#159d78}.path-arrow{font-size:21px}
-.how-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}.how-intro{position:sticky;top:130px}.how-intro p{color:var(--muted);font-size:17px;margin:18px 0 27px;max-width:410px}.steps{display:grid;gap:0}.step{display:grid;grid-template-columns:58px 1fr;gap:22px;padding:23px 0;border-bottom:1px solid var(--line)}.step:first-child{padding-top:0}.step-num{width:48px;height:48px;display:grid;place-items:center;background:var(--mint);color:var(--ink);border-radius:16px;font:700 15px Sora}.step h3{font-size:19px;margin:2px 0 8px}.step p{font-size:14px;color:var(--muted);max-width:480px}
-.exchange{display:grid;grid-template-columns:1fr 1fr;border-radius:32px;overflow:hidden;background:var(--mint)}.exchange-copy{padding:60px}.exchange-copy h2{font-size:clamp(34px,4vw,52px);margin:16px 0}.exchange-copy p{color:#4e6968;max-width:480px}.exchange-art{position:relative;min-height:430px;background:var(--blue);overflow:hidden}.exchange-art img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}.exchange-note{position:absolute;bottom:22px;left:22px;background:var(--ink);color:white;border-radius:14px;padding:13px 17px;font-size:11px}.exchange-note b{display:block;color:var(--lime);font:600 13px Sora;margin-bottom:3px}
-.partners{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.partner-photo{position:relative;border-radius:28px 110px 28px 28px;overflow:hidden;aspect-ratio:1.12;background:var(--blue)}.partner-photo img{width:100%;height:100%;object-fit:cover}.partner-copy p{color:var(--muted);font-size:16px;margin:18px 0 25px;max-width:500px}.partner-links{display:grid;grid-template-columns:1fr 1fr;gap:10px}.partner-link{padding:16px;border:1px solid var(--line);border-radius:15px;font-size:13px;font-weight:700;display:flex;justify-content:space-between;align-items:center;background:#EAF5EF}.partner-link:hover{border-color:var(--teal)}
-.insights{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.insight{background:var(--paper);border-radius:22px;overflow:hidden}.insight img{width:100%;aspect-ratio:1.45;object-fit:cover}.insight-copy{padding:20px}.insight-copy span{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);font-weight:800}.insight h3{font-size:19px;margin:8px 0}.insight p{font-size:13px;color:var(--muted)}
-.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.trust-card{padding:23px;border:1px solid #ffffff25;border-radius:19px;background:#ffffff09}.trust-card b{display:block;font:600 16px Sora;color:var(--lime);margin-bottom:10px}.trust-card p{color:#bfd0cd;font-size:13px}
-.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}.faq-intro p{color:var(--muted);margin-top:15px;max-width:340px}.faq-list details{border-bottom:1px solid var(--line);padding:17px 0}.faq-list summary{list-style:none;cursor:pointer;font:600 16px Sora;display:flex;justify-content:space-between;gap:15px}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary:after{content:"+";font-size:22px;color:var(--teal)}.faq-list details[open] summary:after{content:"−"}.faq-list details p{padding:13px 30px 0 0;color:var(--muted);font-size:14px}
-.last-call{padding:80px 0;background:var(--lime)}.last-call .wrap{display:flex;align-items:center;justify-content:space-between;gap:35px}.last-call h2{font-size:clamp(32px,4vw,52px);max-width:670px}.last-call p{font-size:14px;color:#53645a;margin-top:12px}
-footer{background:#043D2E;color:#c1d8c9;padding:42px 0 18px}.foot-top{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:28px}.foot-brand img{width:155px;background:white;padding:8px;border-radius:12px;margin-bottom:16px}.foot-brand p{font-size:13px;max-width:250px}.foot-col b{display:block;color:white;font:600 13px Sora;margin-bottom:15px}.foot-col a{display:block;font-size:12px;padding:5px 0;color:#b5c9c5}.foot-col a:hover{color:var(--lime)}.disclaimer{margin-top:26px;padding:16px 18px;border-radius:12px;background:#ffffff0b;color:#a9bfba;font-size:11px;line-height:1.7}.foot-bottom{border-top:1px solid #ffffff20;margin-top:18px;padding-top:14px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:11px}.foot-bottom a{margin-left:14px}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}.reveal.visible{opacity:1;transform:none}
-@media(max-width:1000px){.links{gap:15px}.links a{font-size:12px}.brand img{width:165px}.hero-grid{gap:40px}.path:nth-child(n){grid-column:span 6}.path:nth-child(5){grid-column:span 12}.trust-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:800px){.announcement .wrap{min-height:27px;justify-content:center;text-align:center}.announcement .wrap span:first-child{display:none}.nav{min-height:64px}.menu{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:20px 24px 26px;box-shadow:0 18px 30px #102b3b1a;flex-direction:column;align-items:stretch}.links.open{display:flex}.links a{font-size:14px;padding:7px 0}.links .btn{margin-top:6px}.hero{padding:54px 0 70px}.hero-grid,.how-grid,.partners,.faq-grid{grid-template-columns:1fr}.hero-grid{gap:55px}.hero-photo{aspect-ratio:1.15;border-radius:28px 28px 100px 28px}.orbit-one{left:12px}.orbit-two{right:10px}.section{padding:76px 0}.section-head{display:block}.section-head p{margin-top:12px}.how-intro{position:static}.exchange{grid-template-columns:1fr}.exchange-art{min-height:330px}.exchange-copy{padding:38px}.partners{gap:35px}.partner-photo{max-height:430px}.insights{grid-template-columns:1fr 1fr}.last-call .wrap{display:block}.last-call .btn{margin-top:25px}.foot-top{grid-template-columns:1fr 1fr}}
-@media(max-width:540px){.wrap{width:calc(100% - 34px)}.brand img{width:140px}.hero h1{font-size:48px}.hero-copy{font-size:16px}.hero-actions{display:grid}.hero-actions .btn{width:100%}.micro-proof{gap:10px 15px}.orbit-card{padding:12px 13px}.orbit-card b{font-size:11px}.orbit-card small{font-size:9px}.orbit-one{top:8%}.orbit-two{bottom:8%}.pathways{grid-template-columns:1fr}.path:nth-child(n){grid-column:auto;min-height:225px}.path:nth-child(5){grid-column:auto}.steps .step{grid-template-columns:48px 1fr;gap:15px}.step-num{width:42px;height:42px}.exchange-copy{padding:30px 24px}.partner-links{grid-template-columns:1fr}.insights{grid-template-columns:1fr}.trust-grid{grid-template-columns:1fr}.foot-top{grid-template-columns:1fr}.last-call{padding:62px 0}.foot-bottom{display:block}.foot-bottom a{margin:12px 12px 0 0}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-
-/* Emerald Green site background treatment */
-body{background:linear-gradient(135deg,#075E45 0%,#064F3C 46%,#043D2E 100%);background-attachment:fixed;color:#fff}
-.header{background:linear-gradient(110deg,#075E45F2 0%,#043D2EEB 100%);border-bottom:1px solid #ffffff22}
-.links a{color:#E1F1E8}.links a:hover{color:var(--lime)}
-.menu{background:#D8EEE5}
-.hero{background:linear-gradient(125deg,#075E45 0%,#064B39 52%,#043D2E 100%)}
-.hero:before{background:#D8EEE5;opacity:.16}.hero:after{background:#D9EF9B;opacity:.12}
-.kicker{color:#D9EF9B}.hero-copy,.micro-proof{color:#D5E8DE}
-.hero h1 span{color:#D9EF9B}
-.section:not(.white):not(.ink){color:#fff}
-.section:not(.white):not(.ink) .section-head p,
-.section:not(.white):not(.ink) .how-intro p,
-.section:not(.white):not(.ink) .partner-copy p,
-.section:not(.white):not(.ink) .faq-intro p,
-.section:not(.white):not(.ink) .faq-list details p,
-.section:not(.white):not(.ink) .step p{color:#D5E8DE}
-.section:not(.white):not(.ink) .eyebrow{color:#D9EF9B}
-.section:not(.white):not(.ink) .step{border-color:#ffffff35}
-.section:not(.white):not(.ink) .faq-list details{border-color:#ffffff35}
-.section:not(.white):not(.ink) .faq-list summary{color:#fff}
-.section:not(.white):not(.ink) .faq-list summary:after{color:#D9EF9B}
-.section.white{background:linear-gradient(135deg,#E5F3EA 0%,#D8EEE5 55%,#C8E5D6 100%);color:#043D2E}
-.section.ink{background:linear-gradient(135deg,#032D22 0%,#043D2E 100%)}
-.last-call{background:linear-gradient(115deg,#D9EF9B 0%,#C6E8C8 55%,#D8EEE5 100%)}
-@media(max-width:800px){.header{background:linear-gradient(110deg,#075E45F7 0%,#043D2EF2 100%)}}
-
-/* Homepage refresh — compact shell and accessible light surfaces */
-
-html{scroll-padding-top:72px}
-body{background:#FFFFFF;color:#0F2A22}
-.announcement{background:#043D2E;color:#FFFFFF;font-size:13px}
-.announcement .wrap{min-height:32px;height:32px}
-.announcement b{color:#D9EF9B}
-.header{position:sticky;top:0;background:#FFFFFF;border-bottom:1px solid #DCE8E1;backdrop-filter:blur(12px)}
-.nav{min-height:72px;height:72px;gap:20px}
-.brand img{width:auto;height:auto;max-height:48px;max-width:190px;object-fit:contain}
-.links{gap:18px}
-.links a{font-size:13px;color:#173B2D;white-space:nowrap}
-.links a:hover{color:#075E45}
-.nav .btn{min-height:38px;padding:0 14px}
-.menu{width:42px;height:42px;background:#F2F8F5;border-color:#D5E5DC}
-.hero{padding:58px 0 68px;background:linear-gradient(125deg,#F2F8F5 0%,#FFFFFF 58%,#E8F4ED 100%);color:#0F2A22}
-.hero:before{background:#B9DEC8;opacity:.28}.hero:after{background:#D9EF9B;opacity:.18}
-.kicker{color:#075E45}.hero h1{color:#0F2A22}.hero h1 span{color:#075E45}
-.hero-copy,.micro-proof{color:#405A50}
-.section{color:#0F2A22;background:#FFFFFF}
-.section.white{background:#F2F8F5;color:#0F2A22}
-.section:not(.white):not(.ink) .section-head p,.section:not(.white):not(.ink) .how-intro p,.section:not(.white):not(.ink) .partner-copy p,.section:not(.white):not(.ink) .faq-intro p,.section:not(.white):not(.ink) .faq-list details p,.section:not(.white):not(.ink) .step p{color:#405A50}
-.section:not(.white):not(.ink) .eyebrow,.eyebrow{color:#075E45}
-.section:not(.white):not(.ink) .step{border-color:#D5E5DC}
-.section:not(.white):not(.ink) .faq-list details{border-color:#D5E5DC}
-.section:not(.white):not(.ink) .faq-list summary{color:#0F2A22}
-.section:not(.white):not(.ink) .faq-list summary:after{color:#075E45}
-.path:nth-child(1),.path:nth-child(2),.path:nth-child(3),.path:nth-child(4){background:#F2F8F5;color:#0F2A22}
-.path:nth-child(5){background:#075E45;color:#FFFFFF}
-.path p{color:#405A50}.path:nth-child(5) p{color:#E0F0E7}
-.path-icon{background:#FFFFFF;color:#075E45}
-.status{background:#FFFFFF;color:#173B2D}
-.exchange{background:#F2F8F5}.exchange-copy p{color:#405A50}.exchange-art{background:#E8F4ED}
-.partner-link{background:#FFFFFF;color:#173B2D;border-color:#D5E5DC}
-.insight{background:#FFFFFF}.insight-copy p{color:#405A50}
-.last-call{padding:52px 0;background:#075E45;color:#FFFFFF}
-.last-call h2{color:#FFFFFF}.last-call p{color:#E0F0E7}
-.last-call .btn.dark{background:#FFFFFF;color:#043D2E;box-shadow:none}
-footer{background:#043D2E;color:#D6E8DE;padding:40px 0!important}
-.foot-top{grid-template-columns:1.25fr repeat(3,1fr);gap:24px}
-.foot-brand img{width:auto;max-width:190px;height:auto;max-height:56px;object-fit:contain;background:transparent;padding:0;border-radius:0;margin-bottom:12px}
-.foot-brand p{font-size:12px;color:#D6E8DE}
-.foot-col b{font-size:12px;margin-bottom:10px}
-.foot-col a{font-size:12px;padding:3px 0;color:#D6E8DE}
-.disclaimer{margin-top:18px;padding:0;background:transparent;border-radius:0;color:#D6E8DE;font-size:10px;line-height:1.5}
-.foot-bottom{margin-top:14px;padding-top:12px;color:#D6E8DE}
-@media(max-width:1000px){.links{gap:12px}.links a{font-size:12px}.nav{gap:12px}}
-@media(max-width:800px){.nav{min-height:60px;height:60px}.header{background:#FFFFFF}.links{background:#FFFFFF}.links a{font-size:14px}.hero{padding:48px 0 60px}.foot-top{grid-template-columns:1fr 1fr}.last-call{padding:42px 0}}
-@media(max-width:540px){.brand img{max-height:44px;max-width:170px}.announcement{font-size:12px}.announcement .wrap{min-height:30px;height:30px}.foot-top{grid-template-columns:1fr 1fr;gap:22px 16px}.foot-brand{grid-column:1/-1}.foot-brand img{max-height:52px}.disclaimer{font-size:10px}.foot-bottom{font-size:10px}}
-
-</style>
-<style id="compact-footer-overrides">
-footer{padding:14px 0 10px!important}footer>.wrap{max-width:1220px!important}
-footer .foot-top{grid-template-columns:1.15fr repeat(3,1fr)!important;gap:14px!important;padding:0!important;margin:0!important}
-footer .foot-brand img{height:48px!important;max-height:48px!important;max-width:180px!important;margin:0 0 5px!important}
-footer .foot-brand p{font-size:10px!important;line-height:1.35!important;margin:0!important}
-footer .foot-col b{font-size:10px!important;margin:0 0 4px!important;line-height:1.25!important}
-footer .foot-col a{font-size:10px!important;line-height:1.25!important;padding:1px 0!important}
-footer .disclaimer{margin-top:7px!important;padding:0!important;font-size:9px!important;line-height:1.25!important;max-width:100%!important}
-footer .foot-bottom{margin-top:7px!important;padding-top:6px!important;font-size:9px!important;line-height:1.3!important}
-@media(max-width:800px){footer{padding:20px 0 12px!important}footer .foot-top{grid-template-columns:1fr 1fr!important;gap:14px!important}footer .foot-brand{grid-column:1/-1!important}footer .disclaimer{font-size:9px!important;line-height:1.35!important}}
-@media(max-width:540px){footer .foot-top{grid-template-columns:1fr 1fr!important;gap:14px 12px!important}footer .foot-brand img{height:48px!important}footer .foot-col a{font-size:10px!important}footer .foot-bottom{flex-wrap:wrap!important}}
-</style><style id="sitewide-contrast-guard">
-body{color:#102B24!important}.hero{background-color:#F2F8F5!important;color:#102B24!important}
-.hero h1,.hero h1 span,.hero h1 em,.hero h1 strong,.hero h1 b{color:#043D2E!important;-webkit-text-fill-color:#043D2E!important;background:transparent!important;text-shadow:none!important}
-.hero .eyebrow,.hero .eyebrow span{color:#075E45!important;-webkit-text-fill-color:#075E45!important}.hero p,.hero .lead,.hero .hero-copy,.hero .trust-note{color:#344F43!important}
-.section:not(.dark):not(.ink) h2,.section:not(.dark):not(.ink) h3,.card h3,.feature-band h2{color:#043D2E!important}
-.section:not(.dark):not(.ink) p,.card p,.feature-band p,.checks li{color:#344F43!important}
-.btn.primary,.button.primary{background:#075E45!important;color:#fff!important;-webkit-text-fill-color:#fff!important}.btn.secondary,.button.secondary{background:#fff!important;color:#043D2E!important;border-color:#9DB9A9!important}
-footer{background:#043D2E!important;color:#E5F0EA!important}footer p,footer a,footer .disclaimer,footer .foot-bottom{color:#E5F0EA!important}footer .foot-col b{color:#fff!important}footer a:hover{color:#D9EF9B!important}
-:focus-visible{outline:3px solid #075E45!important;outline-offset:3px!important}</style><link rel="stylesheet" href="assets/site.css">
-
-    <link rel="canonical" href="https://clinicconsilium.vercel.app/">
-    <link rel="icon" type="image/png" href="/assets/clinicconsilium-logo-optimized.png">
-    <meta name="theme-color" content="#075E45">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="ClinicConsilium">
-    <meta property="og:title" content="ClinicConsilium — Trusted Healthcare. Without Borders.">
-    <meta property="og:description" content="ClinicConsilium is building a more connected way to navigate healthcare, bringing health information, care pathways and trusted partners into one place.">
-    <meta property="og:url" content="https://clinicconsilium.vercel.app/index.html">
-    <meta property="og:image" content="https://clinicconsilium.vercel.app/assets/clinicconsilium-social-card.svg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:type" content="image/svg+xml">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="ClinicConsilium — Trusted Healthcare. Without Borders.">
-    <meta name="twitter:description" content="ClinicConsilium is building a more connected way to navigate healthcare, bringing health information, care pathways and trusted partners into one place.">
-    <meta name="twitter:image" content="https://clinicconsilium.vercel.app/assets/clinicconsilium-social-card.svg">
-  </head>
+:root{--green:#075E45;--green-dark:#043D2E;--green-mid:#0B8060;--mint:#EAF5EF;--mint-2:#F2F8F5;--ink:#102B24;--muted:#52685E;--line:#D8E6DE;--white:#fff;--amber:#F1B94B;--shadow:0 12px 34px rgba(4,61,46,.08);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:#F6FAF7;color:var(--ink);font:15px/1.55 'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}img{display:block;max-width:100%}svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.skip{position:absolute;left:-999px;top:10px;z-index:100;background:#fff;padding:12px}.skip:focus{left:12px}
+.app{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:248px;padding:26px 18px;background:#fff;border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:30}.brand{display:flex;align-items:center;padding:0 10px 30px}.brand img{width:176px;height:auto;max-height:52px;object-fit:contain}.side-label{padding:12px 12px 8px;color:#8A9A91;font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.side-nav{display:grid;gap:5px}.side-nav a{display:flex;align-items:center;gap:13px;padding:12px 13px;border-radius:13px;color:#52685E;font-size:13px;font-weight:700;transition:.2s}.side-nav a svg{width:19px;height:19px}.side-nav a:hover,.side-nav a.active{background:var(--mint);color:var(--green-dark)}.side-nav a.active{box-shadow:inset 3px 0 var(--green)}.side-spacer{flex:1}.side-note{padding:16px;border-radius:17px;background:var(--mint-2);border:1px solid var(--line)}.side-note b{display:block;font:800 13px Manrope;margin-bottom:5px}.side-note p{font-size:11px;color:var(--muted);margin:0 0 10px}.side-note a{font-size:11px;font-weight:800;color:var(--green)}
+.main{margin-left:248px;min-height:100vh}.topbar{height:78px;position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 clamp(24px,4vw,58px);background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.top-left{display:flex;align-items:center;gap:14px}.mobile-brand{display:none}.page-context{font-size:12px;color:var(--muted);font-weight:600}.top-actions{display:flex;align-items:center;gap:12px}.icon-button{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--ink)}.icon-button:hover{background:var(--mint)}.preview-tag{padding:7px 11px;border-radius:999px;background:var(--mint);color:var(--green-dark);font-size:10px;font-weight:800;letter-spacing:.04em}.avatar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#DCEDE3;color:var(--green-dark);font:800 12px Manrope}
+.content{width:min(1240px,100%);margin:auto;padding:34px clamp(24px,4vw,58px) 80px}.welcome{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:25px}.welcome small{display:block;color:var(--green);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:7px}.welcome h1{font:800 clamp(27px,3vw,38px)/1.18 Manrope,sans-serif;letter-spacing:-.045em;margin:0 0 7px;color:var(--green-dark)}.welcome p{margin:0;color:var(--muted);font-size:14px}.welcome-art{width:66px;height:66px;flex:0 0 66px;border-radius:22px;background:var(--mint);display:grid;place-items:center;color:var(--green);transform:rotate(-5deg)}.welcome-art svg{width:30px;height:30px}
+.search-row{display:flex;gap:12px;margin:0 0 24px}.searchbox{height:52px;display:flex;align-items:center;gap:12px;flex:1;padding:0 17px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 4px 16px rgba(4,61,46,.03)}.searchbox svg{color:#7A8E83;flex:0 0 auto}.searchbox input{width:100%;border:0;outline:0;background:transparent;color:var(--ink);font-size:13px}.searchbox input::placeholder{color:#82938A}.searchbox:focus-within{border-color:var(--green);box-shadow:0 0 0 3px rgba(7,94,69,.1)}.filter-button{width:52px;height:52px;border:1px solid var(--line);border-radius:16px;background:#fff;color:var(--green-dark);display:grid;place-items:center}
+.feature-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(260px,.8fr);gap:18px;margin-bottom:27px}.hero-card{position:relative;min-height:255px;overflow:hidden;display:flex;align-items:center;padding:30px 34px;border-radius:26px;background:linear-gradient(115deg,#075E45 0%,#0B8060 68%,#2D9A79 100%);color:#fff;box-shadow:var(--shadow)}.hero-card:after{content:"";position:absolute;width:280px;height:280px;border:1px solid #ffffff25;border-radius:50%;right:-60px;top:-125px;box-shadow:0 0 0 35px #ffffff0b,0 0 0 75px #ffffff08}.hero-copy{position:relative;z-index:1;max-width:440px}.hero-kicker{font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#CDE8D9}.hero-card h2{font:800 clamp(23px,2.5vw,32px)/1.2 Manrope,sans-serif;letter-spacing:-.04em;margin:10px 0}.hero-card p{max-width:400px;color:#E0F0E7;font-size:13px;margin:0 0 19px}.hero-actions{display:flex;flex-wrap:wrap;gap:9px}.button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:0 16px;border:0;border-radius:12px;background:#fff;color:var(--green-dark);font-size:12px;font-weight:800}.button svg{width:16px;height:16px}.button:hover{transform:translateY(-1px);box-shadow:0 8px 20px #032D2225}.button.ghost{background:#ffffff18;border:1px solid #ffffff55;color:#fff}.journey-card{padding:22px;border:1px solid var(--line);border-radius:24px;background:#fff;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:space-between}.card-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.card-top b{font:800 14px Manrope}.soft-icon{width:38px;height:38px;border-radius:13px;background:var(--mint);display:grid;place-items:center;color:var(--green)}.journey-card p{font-size:12px;color:var(--muted);margin:10px 0 14px}.progress-track{height:7px;border-radius:99px;background:#EAF0EC;overflow:hidden}.progress-track span{display:block;width:34%;height:100%;border-radius:99px;background:var(--green)}.progress-meta{display:flex;justify-content:space-between;gap:10px;margin-top:8px;color:#788A80;font-size:10px}.journey-card a{margin-top:14px;color:var(--green);font-size:11px;font-weight:800}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:29px 0 14px}.section-heading h2{font:800 19px Manrope;letter-spacing:-.03em;margin:0}.section-heading p{font-size:11px;color:var(--muted);margin:4px 0 0}.section-heading>a{font-size:11px;color:var(--green);font-weight:800;white-space:nowrap}
+.quick-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.quick-card{min-height:142px;padding:17px;border:1px solid var(--line);border-radius:19px;background:#fff;box-shadow:0 5px 18px rgba(4,61,46,.035);transition:.2s;display:flex;flex-direction:column}.quick-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#B7D4C4}.quick-card .soft-icon{width:42px;height:42px;margin-bottom:13px}.quick-card b{font:800 13px Manrope;margin-bottom:4px}.quick-card small{font-size:10px;color:var(--muted);line-height:1.45}.status{display:inline-flex;align-items:center;gap:6px;width:max-content;margin-top:auto;padding-top:11px;color:var(--green);font-size:9px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}.status:before{content:"";width:6px;height:6px;border-radius:50%;background:#1C9B70}.status.prep{color:#8B641C}.status.prep:before{background:#E1B34F}.status.planned{color:#718078}.status.planned:before{background:#A5B3AA}
+.lower-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);gap:18px;margin-top:28px}.insight-panel,.updates-panel{padding:21px;border:1px solid var(--line);border-radius:23px;background:#fff}.panel-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}.panel-title h2{font:800 15px Manrope;margin:0}.panel-title a{font-size:10px;color:var(--green);font-weight:800}.insight-list{display:grid;gap:12px}.insight-item{display:grid;grid-template-columns:82px 1fr;gap:13px;align-items:center;min-width:0}.insight-item img{width:82px;height:76px;object-fit:cover;border-radius:13px;background:var(--mint)}.insight-item span{font-size:9px;color:var(--green);font-weight:800;text-transform:uppercase;letter-spacing:.08em}.insight-item b{display:block;font:800 12px Manrope;margin:3px 0}.insight-item p{font-size:10px;color:var(--muted);margin:0;line-height:1.45}
+.update-list{display:grid;gap:0}.update{display:grid;grid-template-columns:38px 1fr;gap:11px;padding:12px 0;border-bottom:1px solid #EDF2EE}.update:first-child{padding-top:0}.update:last-child{border-bottom:0;padding-bottom:0}.update .soft-icon{width:36px;height:36px;border-radius:12px}.update b{display:block;font:800 11px Manrope;margin:1px 0 3px}.update p{font-size:10px;color:var(--muted);margin:0;line-height:1.45}.update em{font-style:normal;color:#8B641C;font-size:9px;font-weight:800}
+.bottom-nav{display:none}.empty-state{display:none;padding:20px;text-align:center;color:var(--muted);font-size:12px}.empty-state.show{display:block}
+footer{margin-top:24px;padding:18px 0;border-top:1px solid var(--line);color:#788A80;font-size:10px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}footer a{color:var(--green);font-weight:700;margin-left:12px}
+@media(max-width:1120px){.sidebar{width:218px}.main{margin-left:218px}.feature-grid{grid-template-columns:1fr}.journey-card{min-height:170px}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){body{background:#F6FAF7}.sidebar{display:none}.main{margin-left:0;padding-bottom:86px}.topbar{height:64px;padding:0 18px}.top-left{gap:10px}.mobile-brand{display:block}.mobile-brand img{width:145px;max-height:42px;object-fit:contain}.page-context{display:none}.top-actions{gap:8px}.preview-tag{font-size:9px;padding:6px 9px}.top-actions .icon-button{width:38px;height:38px}.top-actions .avatar{width:34px;height:34px}.content{padding:25px 17px 28px}.welcome{margin-bottom:20px}.welcome h1{font-size:28px}.welcome p{font-size:12px;max-width:290px}.welcome-art{width:54px;height:54px;flex-basis:54px;border-radius:18px}.search-row{margin-bottom:18px}.searchbox{height:48px;border-radius:14px;padding:0 13px}.filter-button{width:48px;height:48px;border-radius:14px}.feature-grid{gap:12px;margin-bottom:22px}.hero-card{min-height:235px;padding:24px 22px;border-radius:23px}.hero-card h2{font-size:26px}.hero-card p{font-size:12px}.journey-card{min-height:158px;padding:18px;border-radius:20px}.section-heading{margin:24px 0 12px}.section-heading h2{font-size:17px}.quick-grid{gap:10px}.quick-card{min-height:132px;padding:14px;border-radius:17px}.quick-card .soft-icon{width:38px;height:38px;margin-bottom:10px}.quick-card b{font-size:12px}.quick-card small{font-size:9px}.lower-grid{grid-template-columns:1fr;gap:12px;margin-top:23px}.insight-panel,.updates-panel{padding:17px;border-radius:20px}.insight-item{grid-template-columns:74px 1fr}.insight-item img{width:74px;height:68px}.bottom-nav{position:fixed;z-index:40;left:10px;right:10px;bottom:calc(8px + env(safe-area-inset-bottom));height:66px;display:grid;grid-template-columns:repeat(4,1fr);padding:6px;background:rgba(255,255,255,.96);backdrop-filter:blur(18px);border:1px solid #D8E6DE;border-radius:21px;box-shadow:0 10px 34px rgba(4,61,46,.15)}.bottom-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border-radius:15px;color:#718078;font-size:9px;font-weight:700}.bottom-nav a svg{width:19px;height:19px}.bottom-nav a.active{background:var(--mint);color:var(--green-dark)}footer{display:block;line-height:1.7;padding:14px 0}footer span{display:block;margin-top:5px}footer a{margin:0 12px 0 0}}
+@media(max-width:380px){.content{padding-left:13px;padding-right:13px}.welcome h1{font-size:25px}.welcome-art{display:none}.hero-card{padding:21px 18px}.hero-card h2{font-size:23px}.quick-card{padding:12px}.preview-tag{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+.app-launch{display:flex;align-items:center;gap:14px;margin:0 0 22px;padding:15px 18px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 5px 18px rgba(4,61,46,.035);transition:transform .2s,box-shadow .2s}.app-launch:hover{transform:translateY(-2px);box-shadow:var(--shadow)}.app-launch .launch-icon{width:42px;height:42px;flex:0 0 42px;border-radius:14px;background:var(--mint);display:grid;place-items:center;color:var(--green);font-weight:900}.app-launch strong{display:block;font:800 14px Manrope,sans-serif;color:var(--green-dark)}.app-launch small{display:block;color:var(--muted);font-size:11px}.app-launch .launch-arrow{margin-left:auto;color:var(--green);font-size:22px}@media(max-width:560px){.app-launch{padding:12px}.app-launch small{max-width:28ch}}</style>
+  <link rel="stylesheet" href="assets/app-experience.css">
+</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="announcement"><div class="wrap"><span>ClinicConsilium · Trusted Healthcare. Without Borders.</span><b>Building a more connected healthcare journey · Nigeria first</b></div></div>
-<header class="header"><div class="wrap nav">
-<a class="brand" href="index.html" aria-label="ClinicConsilium home"><img src="assets/clinicconsilium-logo-optimized.png" alt="ClinicConsilium — Trusted Healthcare. Without Borders."></a>
-<button class="menu" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
-<nav class="links" id="mainNav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="services.html">Services</a><a href="how-it-works.html">How it works</a><a href="providers.html">For providers</a><a href="international-care.html">International care</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
-</div></header>
-<main id="main">
-<section class="hero"><div class="wrap hero-grid">
-<div class="reveal"><div class="kicker">Your healthcare journey, reimagined</div>
-<h1>Healthcare should feel <span>connected.</span></h1>
-<p class="hero-copy">A clearer way to navigate health information, care options and the people who make care possible. ClinicConsilium is building a connected healthcare journey, starting in Nigeria and looking beyond borders.</p>
-<div class="hero-actions"><a class="btn dark" href="find-care.html">Find verified care <span>↗</span></a><a class="btn light" href="#pathways">Explore care pathways</a></div>
-<div class="micro-proof"><span><i></i>Clear service status</span><span><i></i>Verification-led network</span><span><i></i>Privacy-aware approach</span></div>
-</div>
-<div class="visual reveal"><div class="hero-photo" aria-label="Healthcare photography">
-<img class="active" src="assets/img/illus-hospital.svg" alt="Illustration of a healthcare facility" fetchpriority="high">
-
-
-<div class="photo-label"><span>Trusted care, connected</span>A better starting point for your next step</div></div>
-<div class="orbit-card orbit-one"><b><span class="orbit-icon">✳</span>People-first navigation</b><small>Designed around real care journeys</small></div>
-<div class="orbit-card orbit-two"><b>Nigeria first</b><small>Built with Africa in view</small></div>
-</div>
-</div></section>
-
-<section class="section white" id="pathways"><div class="wrap">
-<div class="section-head reveal"><div><div class="eyebrow">Explore the platform</div><h2>One journey. Different ways to find care.</h2></div><p>Explore the pathways we are building. We clearly distinguish information available today from services still being developed.</p></div>
-<div class="pathways">
-<a class="path reveal" href="providers.html"><div class="path-top"><span class="path-no">01 / PEOPLE</span><span class="path-icon">＋</span></div><div><h3>Healthcare professionals</h3><p>Discover the role qualified professionals will play in a connected care network.</p><div class="path-foot"><span class="status">In preparation</span><span class="path-arrow">↗</span></div></div></a>
-<a class="path reveal" href="hospital-partnerships.html"><div class="path-top"><span class="path-no">02 / FACILITIES</span><span class="path-icon">⌂</span></div><div><h3>Hospitals &amp; clinics</h3><p>Building relationships with care facilities and clinical teams.</p><div class="path-foot"><span class="status">In preparation</span><span class="path-arrow">↗</span></div></div></a>
-<a class="path reveal" href="pharmaceutical-store.html"><div class="path-top"><span class="path-no">03 / MEDICINES</span><span class="path-icon">✚</span></div><div><h3>Pharmacy pathways</h3><p>Our long-term approach to responsible pharmacy access.</p><div class="path-foot"><span class="status">In development</span><span class="path-arrow">↗</span></div></div></a>
-<a class="path reveal" href="international-care.html"><div class="path-top"><span class="path-no">04 / BEYOND BORDERS</span><span class="path-icon">◎</span></div><div><h3>International care</h3><p>Explore treatment coordination pathways as qualified partnerships develop.</p><div class="path-foot"><span class="status">Enquiry pathway</span><span class="path-arrow">↗</span></div></div></a>
-<a class="path reveal" href="insights.html"><div class="path-top"><span class="path-no">05 / KNOWLEDGE</span><span class="path-icon">↗</span></div><div><h3>Health knowledge, made clearer.</h3><p>Read practical health education and understand the systems, questions and decisions that shape a care journey.</p><div class="path-foot"><span class="status live">Available now</span><span class="path-arrow">↗</span></div></div></a>
-</div></div></section>
-
-<section class="section" id="how"><div class="wrap how-grid">
-<div class="how-intro reveal"><div class="eyebrow">A clearer process</div><h2>Less confusion. More direction.</h2><p>Healthcare can be difficult to navigate. Our goal is to make the next step easier to understand, with transparent pathways and responsible coordination as services come online.</p><a class="btn dark" href="how-it-works.html">Explore how it works ↗</a></div>
-<div class="steps">
-<div class="step reveal"><div class="step-num">01</div><div><h3>Start with what you need</h3><p>Explore health information and the care pathways relevant to your situation.</p></div></div>
-<div class="step reveal"><div class="step-num">02</div><div><h3>Understand the pathway</h3><p>See what is currently available, what is being prepared and what is planned.</p></div></div>
-<div class="step reveal"><div class="step-num">03</div><div><h3>Make an informed enquiry</h3><p>Use the appropriate enquiry route when it is available. Do not send detailed medical records through general forms.</p></div></div>
-<div class="step reveal"><div class="step-num">04</div><div><h3>Move forward responsibly</h3><p>As qualified partners and services are onboarded, the platform will support clearer next steps.</p></div></div>
-</div></div></section>
-
-<section class="section white"><div class="wrap"><div class="exchange reveal">
-<div class="exchange-copy"><div class="eyebrow">The future of continuity</div><h2>Your health story should stay with you.</h2><p>We envision a patient-controlled Health Exchange that helps people share relevant health information with the professionals they choose. Consent, clear permissions and accountability must come first.</p><div style="margin-top:25px"><span class="status">Planned · not yet available</span></div></div>
-<div class="exchange-art"><img src="assets/img/illus-docs.svg" alt="Illustration of organised health information" loading="lazy"><div class="exchange-note"><b>Health Exchange</b>Patient-controlled record sharing · Future phase</div></div>
-</div></div></section>
-
-<section class="section" id="partners"><div class="wrap partners">
-<div class="partner-photo reveal"><img src="assets/img/illus-network.svg" alt="Illustration of a connected healthcare network" loading="lazy"></div>
-<div class="partner-copy reveal"><div class="eyebrow">Build with us</div><h2>Better healthcare is built together.</h2><p>We are developing relationships with qualified healthcare professionals, hospitals, clinics and pharmacy organisations. Every prospective partner must go through review; submitting an interest form does not confer verified status.</p>
-<div class="partner-links"><a class="partner-link" href="provider-interest.html">Healthcare professionals <span>↗</span></a><a class="partner-link" href="hospital-partnerships.html">Hospitals &amp; clinics <span>↗</span></a><a class="partner-link" href="partnership-enquiry.html">Pharmacy partners <span>↗</span></a><a class="partner-link" href="about.html">Our approach <span>↗</span></a></div>
-</div></div></section>
-
-<section class="section white" id="insights"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">Knowledge for everyday decisions</div><h2>Good information is part of good care.</h2></div><p>Explore practical, accessible health education to help you ask better questions and navigate care with greater confidence.</p></div>
-<div class="insights">
-<a class="insight reveal" href="insights.html"><img src="assets/img/illus-people.svg" alt="Illustration of people working together" loading="lazy"><div class="insight-copy"><span>Everyday wellbeing</span><h3>Prevention and healthy living</h3><p>Small, informed choices that support long-term health.</p></div></a>
-<a class="insight reveal" href="insights.html"><img src="assets/img/illus-book.svg" alt="Illustration representing health information" loading="lazy"><div class="insight-copy"><span>Medicine safety</span><h3>Using medicines responsibly</h3><p>Why reliable information and proper dispensing matter.</p></div></a>
-<a class="insight reveal" href="insights.html"><img src="assets/img/illus-pill.svg" alt="Illustration representing medicine safety" loading="lazy"><div class="insight-copy"><span>Care navigation</span><h3>Finding your way through care</h3><p>What to prepare and what to ask when seeking care.</p></div></a>
-</div></div></section>
-
-<section class="section ink"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">Our commitments</div><h2>Trust is built into every step.</h2></div><p>Healthcare deserves clarity, responsibility and respect for the people seeking it.</p></div>
-<div class="trust-grid">
-<div class="trust-card reveal"><b>Verification first</b><p>Prospective providers and organisations must be reviewed before being represented as verified partners.</p></div>
-<div class="trust-card reveal"><b>Privacy matters</b><p>Do not share detailed medical records or sensitive health information through general enquiry forms.</p></div>
-<div class="trust-card reveal"><b>Honest status</b><p>We distinguish what is available now from features in preparation and future plans.</p></div>
-<div class="trust-card reveal"><b>Safety before speed</b><p>ClinicConsilium is not an emergency service. In an emergency, contact local emergency services.</p></div>
-</div></div></section>
-
-<section class="section white"><div class="wrap faq-grid"><div class="faq-intro reveal"><div class="eyebrow">A few answers</div><h2>Questions, answered clearly.</h2><p>Learn what ClinicConsilium is building, what is available today and how to take part.</p></div>
-<div class="faq-list reveal">
-<details><summary>What is ClinicConsilium?</summary><p>ClinicConsilium is a healthcare access and coordination platform being developed to help people navigate health information, qualified providers and care pathways, starting in Nigeria.</p></details>
-<details><summary>Can I book an appointment or buy medicine now?</summary><p>Not yet. The current release focuses on public health information and selected enquiries. Appointments, medicine access, patient accounts and clinical services are future development areas.</p></details>
-<details><summary>Can I submit medical records through the website?</summary><p>Please do not send medical records, diagnoses, test results, passport details or other sensitive information through general enquiry forms.</p></details>
-<details><summary>How can a healthcare organisation partner with ClinicConsilium?</summary><p>Use the relevant professional or organisation interest pathway. Submissions are subject to review and do not automatically establish a partnership or verified listing.</p></details>
-<details><summary>Is ClinicConsilium an emergency service?</summary><p>No. ClinicConsilium does not provide emergency response, diagnosis or treatment. In an emergency, contact your local emergency services immediately.</p></details>
-</div></div></section>
-
-<section class="last-call"><div class="wrap"><div><h2>A more connected healthcare journey starts with a clearer next step.</h2><p>Explore the platform and learn what is being built.</p></div><a class="btn dark" href="contact.html">Visit our enquiry page ↗</a></div></section>
+<div class="app">
+<aside class="sidebar" aria-label="Main navigation">
+<a class="brand" href="index.html"><img src="assets/clinicconsilium-logo-optimized.png" alt="ClinicConsilium"></a>
+<div class="side-label">Workspace</div>
+<nav class="side-nav">
+<a class="active" href="index.html" aria-current="page"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>Home</a>
+<a href="#pathways"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>Explore care</a>
+<a href="#insights"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Health insights</a>
+<a href="providers.html"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM20 8v6M23 11h-6"/></svg>For professionals</a>
+<a href="international-care.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>International care</a>
+</nav>
+<div class="side-label">Get in touch</div>
+<nav class="side-nav"><a href="contact.html"><svg viewBox="0 0 24 24"><path d="M4 4h16v13H7l-3 3z"/><path d="M8 9h8M8 13h5"/></svg>Contact & enquiries</a><a href="about.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 11v5M12 7h.01"/></svg>About ClinicConsilium</a></nav>
+<div class="side-spacer"></div>
+<div class="side-note"><b>Here to help you navigate.</b><p>Explore what is available today and what we are preparing for the future.</p><a href="how-it-works.html">How it works ↗</a></div>
+</aside>
+<div class="main">
+<header class="topbar">
+<div class="top-left"><a class="mobile-brand" href="index.html"><img src="assets/clinicconsilium-logo-optimized.png" alt="ClinicConsilium"></a><span class="page-context">Your healthcare navigation space</span></div>
+<div class="top-actions"><span class="preview-tag">PUBLIC PREVIEW</span><a class="icon-button" href="contact.html" aria-label="Contact us"><svg viewBox="0 0 24 24"><path d="M4 4h16v13H7l-3 3z"/><path d="M8 9h8M8 13h5"/></svg></a><span class="avatar" aria-label="Guest visitor">CC</span></div>
+</header>
+<main class="content" id="main">
+<section class="welcome" aria-labelledby="welcome-title"><div><small>WELCOME TO CLINICCONSILIUM</small><h1 id="welcome-title">Your health journey,<br>made clearer.</h1><p>Explore information, understand your options and find a clearer next step.</p></div><div class="welcome-art" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.5-8 11-8 11z"/><path d="M8 12h2l1.2-2.5L13 15l1.2-3H16"/></svg></div></section>
+<a class="app-launch" href="app.html"><span class="launch-icon" aria-hidden="true">↗</span><span><strong>Open the app view</strong><small>A mobile-first way to explore ClinicConsilium’s care pathways and information.</small></span><span class="launch-arrow" aria-hidden="true">→</span></a>
+<form class="search-row" id="siteSearch" role="search"><label class="searchbox"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="searchInput" type="search" placeholder="Search care pathways, services or health topics" aria-label="Search care pathways, services or health topics"></label><button class="filter-button" type="submit" aria-label="Search"><svg viewBox="0 0 24 24"><path d="M4 7h16M7 12h10M10 17h4"/><circle cx="8" cy="7" r="2"/><circle cx="15" cy="12" r="2"/></svg></button></form>
+<section class="feature-grid" aria-label="Getting started">
+<article class="hero-card"><div class="hero-copy"><div class="hero-kicker">A more human approach to healthcare</div><h2>Start with the right information.</h2><p>Understand care options, prepare better questions and explore the pathways ClinicConsilium is building.</p><div class="hero-actions"><a class="button" href="how-it-works.html">Explore how it works <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="button ghost" href="contact.html">Make an enquiry</a></div></div></article>
+<article class="journey-card"><div><div class="card-top"><b>Your next step</b><span class="soft-icon"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg></span></div><p>Begin by exploring reliable health information and the care pathway that best matches your question.</p><div class="progress-track" aria-label="Platform development status"><span></span></div><div class="progress-meta"><span>Platform development</span><span>Early access phase</span></div></div><a href="services.html">See current service status ↗</a></article>
+</section>
+<div class="section-heading" id="pathways"><div><h2>Explore care pathways</h2><p>Choose an area to learn more.</p></div><a href="services.html">View all pathways ↗</a></div>
+<section class="quick-grid" id="pathwayCards" aria-label="Care pathways">
+<a class="quick-card searchable" data-searchable href="providers.html"><span class="soft-icon"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM20 8v6M23 11h-6"/></svg></span><b>Healthcare professionals</b><small>Learn about our approach to qualified care professionals.</small><span class="status prep">In preparation</span></a>
+<a class="quick-card searchable" data-searchable href="hospital-partnerships.html"><span class="soft-icon"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V5h14v16M9 9h2M13 9h2M9 13h2M13 13h2M10 21v-4h4v4"/></svg></span><b>Hospitals & clinics</b><small>Explore how care facilities can express partnership interest.</small><span class="status prep">In preparation</span></a>
+<a class="quick-card searchable" data-searchable href="international-care.html"><span class="soft-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span><b>International care</b><small>Understand questions to ask before considering cross-border care.</small><span class="status">Enquiry pathway</span></a>
+<a class="quick-card searchable" data-searchable href="insights.html"><span class="soft-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><b>Health insights</b><small>Read practical, accessible health education and guidance.</small><span class="status">Open now</span></a>
+</section>
+<div class="empty-state" id="emptyState">No matching pathways found. Try another search term.</div>
+<section class="lower-grid">
+<article class="insight-panel" id="insights"><div class="panel-title"><h2>Knowledge for everyday health</h2><a href="insights.html">See all insights ↗</a></div><div class="insight-list">
+<a class="insight-item searchable" data-searchable href="insights.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nurse%20attending%20to%20patient%20in%20clinic.jpg?width=640" alt="Nurse attending to a patient in a Nigerian clinic" loading="lazy"><div><span>Everyday wellbeing</span><b>Prevention and healthy living</b><p>Small, informed choices that support long-term health.</p></div></a>
+<a class="insight-item searchable" data-searchable href="insights.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20uniformed%20nurse%20listening%20to%20a%20patient's%20BP.jpg?width=640" alt="Nurse checking a patient's blood pressure in Ghana" loading="lazy"><div><span>Medicine safety</span><b>Using medicines responsibly</b><p>Why reliable information and proper dispensing matter.</p></div></a>
+<a class="insight-item searchable" data-searchable href="insights.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nurse%20attending%20to%20a%20patient.jpg?width=640" alt="Nurse attending to a patient at a medical camp in Uganda" loading="lazy"><div><span>Care navigation</span><b>Finding your way through care</b><p>What to prepare and what to ask when seeking care.</p></div></a>
+</div></article>
+<article class="updates-panel"><div class="panel-title"><h2>What’s available today?</h2><a href="status.html">Full status ↗</a></div><div class="update-list">
+<div class="update"><span class="soft-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v13H7l-3 3z"/><path d="M8 9h8M8 13h5"/></svg></span><div><b>General enquiries</b><p>Ask a question about the platform or express interest.</p><em>OPEN NOW</em></div></div>
+<div class="update"><span class="soft-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15z"/></svg></span><div><b>Health education</b><p>Browse public information and practical guidance.</p><em>OPEN NOW</em></div></div>
+<div class="update"><span class="soft-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><div><b>Appointments & patient accounts</b><p>Digital booking and patient workspaces are future features.</p><em>PLANNED</em></div></div>
+</div></article>
+</section>
+<footer><span>© ClinicConsilium · Trusted Healthcare. Without Borders.</span><span><a href="privacy.html">Privacy</a><a href="safety.html">Safety</a><a href="terms.html">Terms</a><a href="image-credits.html">Image credits</a></span></footer>
 </main>
-<footer><div class="wrap"><div class="foot-top">
-<div class="foot-brand"><img src="assets/clinicconsilium-logo-optimized.png" alt="ClinicConsilium"><p>Trusted Healthcare. Without Borders.<br>Trusted care, connected.</p></div>
-<div class="foot-col"><b>Explore</b><a href="index.html#pathways">Care pathways</a><a href="how-it-works.html">How it works</a><a href="insights.html">Health insights</a><a href="faq.html">FAQ</a></div>
-<div class="foot-col"><b>For partners</b><a href="provider-interest.html">Professionals</a><a href="hospital-partnerships.html">Hospitals &amp; clinics</a><a href="partnership-enquiry.html">Pharmacy partners</a><a href="partnerships.html">Partnerships</a></div>
-<div class="foot-col"><b>ClinicConsilium</b><a href="about.html">About</a><a href="contact.html">Contact</a><a href="safety.html">Safety</a><a href="trust-security.html">Trust &amp; security</a></div>
 </div>
-<div class="disclaimer">ClinicConsilium is a healthcare access and coordination platform in development. It is not a hospital, pharmacy or emergency service and does not provide diagnosis or treatment. Service availability may change as development progresses. Photographs are illustrative and do not imply partnership or endorsement. Image credit: Ninthgrid via Unsplash (Unsplash License).</div>
-<div class="foot-bottom"><span>© ClinicConsilium</span><span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="accessibility.html">Accessibility</a></span></div>
-</div></footer>
+</div>
+<nav class="bottom-nav" aria-label="Mobile navigation">
+<a class="active" href="index.html" aria-current="page"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>Home</a>
+<a href="#pathways"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18"/></svg>Explore</a>
+<a href="#insights"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15z"/></svg>Insights</a>
+<a href="contact.html"><svg viewBox="0 0 24 24"><path d="M4 4h16v13H7l-3 3z"/><path d="M8 9h8M8 13h5"/></svg>Contact</a>
+</nav>
 <script>
-(function(){var btn=document.getElementById('menuToggle'),nav=document.getElementById('mainNav');btn.addEventListener('click',function(){var open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));btn.setAttribute('aria-label',open?'Close navigation':'Open navigation')});nav.addEventListener('click',function(e){if(e.target.closest('a')){nav.classList.remove('open');btn.setAttribute('aria-expanded','false')}});var slides=[].slice.call(document.querySelectorAll('.hero-photo img'));if(slides.length>1&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){var i=0;window.setInterval(function(){slides[i].classList.remove('active');i=(i+1)%slides.length;slides[i].classList.add('active')},5200)}var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver'in window)){els.forEach(function(el){el.classList.add('visible')});return}var io=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('visible');io.unobserve(entry.target)}})},{threshold:.12});els.forEach(function(el){io.observe(el)});setTimeout(function(){els.forEach(function(el){el.classList.add('visible')})},4000)})();
+(function(){var form=document.getElementById('siteSearch');var input=document.getElementById('searchInput');var items=[].slice.call(document.querySelectorAll('[data-searchable]'));var empty=document.getElementById('emptyState');function filter(){var q=input.value.trim().toLowerCase();var visible=0;items.forEach(function(item){var match=!q||item.textContent.toLowerCase().indexOf(q)>-1;item.style.display=match?'':'none';if(match)visible++});empty.classList.toggle('show',!!q&&visible===0)}form.addEventListener('submit',function(e){e.preventDefault();filter()});input.addEventListener('input',filter);document.querySelectorAll('.bottom-nav a[href^="#"]').forEach(function(a){a.addEventListener('click',function(){document.querySelectorAll('.bottom-nav a').forEach(function(x){x.classList.remove('active')});a.classList.add('active')})})})();
 </script>
-</body></html>
+</body>
+</html>

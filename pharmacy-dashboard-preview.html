@@ -247,6 +247,7 @@ footer{background:#043D2E!important;color:#E5F0EA!important}footer p,footer a,fo
 @media(max-width:390px){.content{padding-inline:10px}.top-actions .preview-pill{display:none}.user-chip strong{font-size:11px}.medicine-banner{align-items:flex-start;padding:13px}.medicine-banner span:not(.banner-icon){font-size:12px}}
 .pharmacy-preview:after{content:"PREVIEW";position:fixed;right:18px;bottom:18px;z-index:50;pointer-events:none;transform:rotate(-16deg);font:800 48px Manrope,Arial,sans-serif;letter-spacing:.12em;color:rgba(4,61,46,.10)}
 </style>
+  <link rel="stylesheet" href="assets/app-experience.css">
 </head>
 <body class="pharmacy-preview"><div class="topline"><span>ClinicConsilium · Trusted Healthcare. Without Borders.</span><strong>PREVIEW WORKSPACE · SAMPLE DATA</strong></div><div class="app"><aside class="sidebar" id="sidebar"><a class="brand" href="index.html"><img src="assets/clinicconsilium-logo-optimized.png" alt="ClinicConsilium" onerror="this.outerHTML='<span class=&quot;brandfallback&quot;>ClinicConsilium<span>TRUSTED CARE, CONNECTED</span></span>'"></a><div><div class="side-label">YOUR WORKSPACE</div><nav class="side-nav" aria-label="Pharmacy dashboard navigation">
 <button type="button" data-view="overview" class="active"><span class="nav-icon">⌂</span><span>Overview</span></button>
@@ -291,4 +292,5 @@ document.querySelectorAll('[data-availability-filter]').forEach(select=>select.a
 document.querySelectorAll('[data-preview-csv]').forEach(input=>input.addEventListener('change',()=>{const toast=document.getElementById('toast');toast.textContent=input.files?.[0]?'Preview only — file selected, not uploaded.':'No file selected.';toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}));
 document.querySelectorAll('[data-preview-upload]').forEach(button=>button.addEventListener('click',()=>{const toast=document.getElementById('toast');toast.textContent='CSV upload is not active. No file was sent or stored.';toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}));})();})();
 </script><link rel="stylesheet" href="assets/dashboard-shell.css">
+<link rel="stylesheet" href="assets/app-experience.css">
 </body></html>

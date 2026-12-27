@@ -275,7 +275,8 @@ h1,h2,h3,strong{font-family:Manrope,Inter,Arial,sans-serif}.topline{height:32px;
 @media(max-width:390px){.content{padding-inline:10px}.top-actions .preview-pill{display:none}.user-chip strong{font-size:11px}.availability-head,.availability-row{grid-template-columns:76px repeat(3,minmax(0,1fr))}.availability-row>strong{font-size:11px}.availability-slot{font-size:9px;overflow-wrap:anywhere}.referral-actions{flex-wrap:wrap}.action-button{flex:1}}
 .professional-preview:after{content:"PREVIEW";position:fixed;right:18px;bottom:20px;z-index:50;pointer-events:none;transform:rotate(-16deg);font:800 48px Manrope,Arial,sans-serif;letter-spacing:.12em;color:rgba(4,61,46,.10)}
 </style>
-<style>html.cc-access-pending body>*:not(#cc-access-gate){visibility:hidden!important}</style><script>document.documentElement.classList.add("cc-access-pending")</script><script src="/assets/js/dashboard-access-guard.js" data-workspace="professional" defer></script></head>
+<style>html.cc-access-pending body>*:not(#cc-access-gate){visibility:hidden!important}</style><script>document.documentElement.classList.add("cc-access-pending")</script><script src="/assets/js/dashboard-access-guard.js" data-workspace="professional" defer></script>  <link rel="stylesheet" href="assets/app-experience.css">
+</head>
 <body><div class="topline"><span>ClinicConsilium · Trusted Healthcare. Without Borders.</span><strong>PROFESSIONAL WORKSPACE · SECURE ACCESS</strong></div><div class="app"><aside class="sidebar" id="sidebar"><a class="brand" href="index.html"><img src="assets/clinicconsilium-logo-optimized.png" alt="ClinicConsilium" onerror="this.outerHTML='<span class=&quot;brandfallback&quot;>ClinicConsilium<span>TRUSTED CARE, CONNECTED</span></span>'"></a><div><div class="side-label">YOUR WORKSPACE</div><nav class="side-nav" aria-label="Professional dashboard navigation">
 <button type="button" data-view="overview" class="active"><span class="nav-icon">⌂</span><span>Overview</span></button>
 <button type="button" data-view="profile"><span class="nav-icon">♙</span><span>Profile</span></button>
@@ -322,4 +323,5 @@ h1,h2,h3,strong{font-family:Manrope,Inter,Arial,sans-serif}.topline{height:32px;
 document.querySelectorAll('[data-demo-slot]').forEach(slot=>slot.addEventListener('click',()=>{const active=slot.getAttribute('aria-pressed')==='true';slot.setAttribute('aria-pressed',String(!active));slot.textContent=active?'Available?':'Selected';toast.textContent='Availability editing is not connected.';toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}));
 document.querySelectorAll('[data-demo-action]').forEach(action=>action.addEventListener('click',()=>{toast.textContent='Referral actions are not connected.';toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}));})();
 </script><link rel="stylesheet" href="assets/dashboard-shell.css">
+<link rel="stylesheet" href="assets/app-experience.css">
 </body></html>
