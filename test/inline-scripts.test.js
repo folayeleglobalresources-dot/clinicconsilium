@@ -43,10 +43,16 @@ test('all inline JavaScript in root HTML files parses successfully', async (t) =
       const [, attributes, code] = match;
       if (!isJavaScriptScript(attributes)) continue;
 
+      const isModule = /\\btype\\s*=\\s*(?:\"module\"|'module'|module)/i.test(attributes);
+      const moduleBody = isModule
+        ? code.replace(/^\\s*import\\s+(?:[^'\";]*?\\s+from\\s*)?['\"][^'\"]+['\"]\\s*;?\\s*/gm, '')
+        : code;
+      const compilableCode = isModule ? `(async () => {\\n${moduleBody}\\n})()` : code;
+
       checkedScripts += 1;
       await t.test(`${file} inline script #${checkedScripts}`, () => {
         assert.doesNotThrow(
-          () => new vm.Script(code, { filename: file }),
+          () => new vm.Script(compilableCode, { filename: file }),
           `JavaScript syntax error in ${file}`,
         );
       });
