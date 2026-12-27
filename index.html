@@ -77,6 +77,32 @@ footer .foot-brand,footer .footer-brand{align-self:start!important}
 .hero .hero-note{justify-content:center!important;text-align:center!important}
 @media(max-width:700px){.hero{height:auto!important;min-height:0!important;padding:0!important}.hero .hero-background-image{height:auto!important;min-height:0!important;object-fit:contain!important;object-position:center center!important}.hero .hero-grid{width:calc(100% - 36px)!important;min-height:0!important;padding:0!important}.hero .hero-content{width:100%!important;padding:34px 0!important}.hero h1{font-size:clamp(34px,8.5vw,44px)!important;line-height:1.08!important;margin:12px 0!important}.hero .hero-copy{font-size:14px!important;line-height:1.55!important;margin-bottom:16px!important}.hero .actions{width:100%!important;gap:10px!important}.hero .btn{min-height:46px!important;padding-inline:13px!important}}
 
+
+/* Text legibility without altering the photograph: restore the image and use a light text panel. */
+.hero .hero-background-image{filter:none!important}
+.hero:after{background:transparent!important}
+.hero .hero-content{
+  box-sizing:border-box!important;
+  padding:clamp(24px,3.4vw,42px)!important;
+  border-radius:18px!important;
+  background:rgba(255,255,255,.90)!important;
+  border:1px solid rgba(255,255,255,.72)!important;
+  box-shadow:0 14px 42px rgba(0,35,24,.16)!important;
+  backdrop-filter:blur(7px)!important;
+}
+.hero .eyebrow{color:#075E45!important}
+.hero .eyebrow:before{background:#075E45!important}
+.hero h1,.hero h1 span{color:#043D2E!important;text-shadow:none!important}
+.hero .hero-copy{color:#29483A!important}
+.hero .hero-note{color:#365247!important}
+.hero .hero-note span{background:#087653!important}
+.hero .btn-primary{background:#075E45!important;color:#fff!important}
+.hero .btn-primary:hover{background:#043D2E!important}
+.hero .btn-outline{background:#fff!important;color:#043D2E!important;border:1px solid #9CB9A8!important}
+@media(max-width:700px){
+ .hero .hero-content{padding:22px 18px!important;border-radius:14px!important}
+}
+
 </style>
 </head>
 <body>
