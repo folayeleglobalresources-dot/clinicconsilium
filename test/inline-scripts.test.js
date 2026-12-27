@@ -10,7 +10,7 @@ const htmlFiles = fs.readdirSync(root)
   .sort();
 
 function isJavaScriptScript(attributes) {
-  if (/\bsrc\s*(?:=|\s|$)/i.test(attributes)) return false;
+  if (/(?:^|\\s)src\\s*=/i.test(attributes)) return false;
 
   const typeMatch = attributes.match(/\btype\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i);
   if (!typeMatch) return true;
