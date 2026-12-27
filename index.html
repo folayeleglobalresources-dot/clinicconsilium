@@ -62,17 +62,20 @@ footer .foot-brand,footer .footer-brand{align-self:start!important}
 /* Let the image's intrinsic aspect ratio set the hero height. */
 .hero .hero-background-image{grid-area:1/1!important;display:block!important;width:100%!important;height:auto!important;min-height:0!important;max-width:none!important;object-fit:contain!important;object-position:center center!important}
 
-.hero .hero-grid{grid-area:1/1!important;align-self:stretch!important;display:flex!important;align-items:center!important;justify-content:center!important;
+/* Keep the full message above the photograph and guarantee contrast at every screen size. */
+.hero .hero-background-image{position:relative!important;z-index:0!important;align-self:stretch!important;filter:brightness(.43) contrast(1.08)!important}
+.hero:after{z-index:1!important;background:linear-gradient(90deg,rgba(2,27,21,.58),rgba(3,42,32,.34) 62%,rgba(3,42,32,.18)),linear-gradient(0deg,rgba(2,27,21,.34),rgba(2,27,21,.12))!important}
+.hero .hero-grid{grid-area:1/1!important;position:relative!important;z-index:2!important;align-self:stretch!important;display:flex!important;align-items:center!important;justify-content:center!important;
  width:min(100% - 48px,1200px)!important;min-height:0!important;margin-inline:auto!important}
 .hero .hero-content{display:flex!important;flex-direction:column!important;align-items:center!important;
- justify-content:center!important;text-align:center!important;width:min(100%,850px)!important;margin-inline:auto!important;padding:18px 0!important}
+ justify-content:center!important;text-align:center!important;width:min(100%,850px)!important;margin-inline:auto!important;padding:clamp(30px,5vw,64px) 0!important}
 .hero .eyebrow{margin-inline:auto!important}
 .hero h1,.hero .hero-copy{max-width:860px!important;text-align:center!important}.hero h1{font-size:clamp(38px,4.3vw,58px)!important;line-height:1.06!important;margin:12px 0!important}.hero .hero-copy{font-size:clamp(14px,1.15vw,15px)!important;line-height:1.55!important;margin-bottom:16px!important}.hero .hero-note{margin-top:18px!important}
 .hero .hero-copy{margin-inline:auto!important}
 .hero .actions{display:flex!important;align-items:center!important;justify-content:center!important;
  flex-wrap:wrap!important;margin-inline:auto!important}
 .hero .hero-note{justify-content:center!important;text-align:center!important}
-@media(max-width:700px){.hero{height:auto!important;min-height:0!important;padding:0!important}.hero .hero-background-image{height:auto!important;min-height:0!important;object-fit:contain!important;object-position:center center!important}.hero .hero-grid{width:calc(100% - 36px)!important;min-height:0!important;padding:24px 0!important}.hero .hero-content{width:100%!important;padding:12px 0!important}.hero h1{font-size:clamp(34px,8.5vw,44px)!important;line-height:1.08!important;margin:12px 0!important}.hero .hero-copy{font-size:14px!important;line-height:1.55!important;margin-bottom:16px!important}.hero .actions{width:100%!important;gap:10px!important}.hero .btn{min-height:46px!important;padding-inline:13px!important}}
+@media(max-width:700px){.hero{height:auto!important;min-height:0!important;padding:0!important}.hero .hero-background-image{height:auto!important;min-height:0!important;object-fit:contain!important;object-position:center center!important}.hero .hero-grid{width:calc(100% - 36px)!important;min-height:0!important;padding:0!important}.hero .hero-content{width:100%!important;padding:34px 0!important}.hero h1{font-size:clamp(34px,8.5vw,44px)!important;line-height:1.08!important;margin:12px 0!important}.hero .hero-copy{font-size:14px!important;line-height:1.55!important;margin-bottom:16px!important}.hero .actions{width:100%!important;gap:10px!important}.hero .btn{min-height:46px!important;padding-inline:13px!important}}
 
 </style>
 </head>
