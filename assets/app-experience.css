@@ -136,3 +136,8 @@ th{background:var(--cc-tint)!important;color:var(--cc-primary-dark)!important}td
  .user-chip small{display:none}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Site-wide size adjustment: scale the complete interface uniformly by 10%.
+   The compensated width keeps the scaled page aligned with the viewport. */
+html { zoom: 0.9; }

@@ -233,3 +233,7 @@ body .cc-app-header small {
     max-width: min(190px, 62vw) !important;
   }
 }
+
+
+/* Consistent 90% interface scale for pages using the shared public stylesheet. */
+html { zoom: 0.9; }
