@@ -45,7 +45,7 @@ test('all inline JavaScript in root HTML files parses successfully', async (t) =
 
       const isModule = /\btype\s*=\s*(?:"module"|'module'|module)/i.test(attributes);
       const moduleBody = isModule
-        ? code.replace(/^\s*import\s+(?:[^'";]*?\s+from\s*)?['"][^'"]+['"]\s*;?\s*/gm, '')
+        ? code.replace(/^\s*import\b[^;\n]*;?\s*/gm, '')
         : code;
       const compilableCode = isModule ? '(async () => {\n' + moduleBody + '\n})()' : code;
 
