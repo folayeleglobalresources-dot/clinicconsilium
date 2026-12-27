@@ -140,7 +140,4 @@ th{background:var(--cc-tint)!important;color:var(--cc-primary-dark)!important}td
 
 /* Site-wide size adjustment: scale the complete interface uniformly by 10%.
    The compensated width keeps the scaled page aligned with the viewport. */
-body {
-  zoom: 0.9;
-  width: 111.111111%;
-}
+html { zoom: 0.9; }
