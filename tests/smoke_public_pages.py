@@ -100,8 +100,11 @@ class PublicSiteSmokeTests(unittest.TestCase):
                     if path == "/":
                         if page.locator(".primary-nav a").count() < 5:
                             problems.append(f"{width}px {path}: landing-page navigation missing")
-                        if page.locator("h1").count() != 1 or page.locator(".hero-image img").count() != 1:
-                            problems.append(f"{width}px {path}: landing-page hero content missing")
+                        if page.locator("h1").count() != 1:
+                            problems.append(f"{width}px {path}: landing-page hero heading missing")
+                        hero_background = page.locator(".hero").evaluate("(el) => getComputedStyle(el, \"::before\").backgroundImage")
+                        if "images.pexels.com/photos/33132346" not in hero_background:
+                            problems.append(f"{width}px {path}: full-width healthcare hero background missing")
                     elif path == "/app.html":
                         shell_nav = page.locator(".rail a") if width == 1360 else page.locator("nav.tab a")
                         if shell_nav.count() < 5:
