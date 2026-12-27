@@ -141,3 +141,116 @@ th{background:var(--cc-tint)!important;color:var(--cc-primary-dark)!important}td
 /* Site-wide size adjustment: scale the complete interface uniformly by 10%.
    The compensated width keeps the scaled page aligned with the viewport. */
 html { zoom: 0.9; }
+
+
+/* ClinicConsilium brand refresh — unified typography, contrast and footer system. */
+:root{
+ --cc-primary:#087653;--cc-primary-dark:#064532;--cc-accent:#10A875;
+ --cc-lime:#DDF28C;--cc-page:#F5F9F6;--cc-surface:#FFFFFF;
+ --cc-text:#142D24;--cc-muted:#536B60;--cc-line:#D8E5DC;
+ --cc-shadow:0 14px 38px rgba(6,69,50,.075);--cc-radius:18px;
+}
+html{color-scheme:light}
+body{font-family:"DM Sans",Arial,sans-serif;color:var(--cc-text);background:var(--cc-page);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4,h5,h6{font-family:"Manrope","DM Sans",Arial,sans-serif;letter-spacing:-.035em}
+p,li,label{line-height:1.72}
+a{color:var(--cc-primary)}
+button,input,select,textarea{font-family:inherit}
+:focus-visible{outline:3px solid rgba(16,168,117,.42);outline-offset:3px}
+
+/* Dashboard and account surfaces: remove legacy purple/blue identity and unify green system. */
+:root{
+ --plum:#064532;--plum2:#087653;--ivory:#F5F9F6;--paper:#FFFFFF;--ink:#142D24;
+ --muted:#536B60;--line:#D8E5DC;--lav:#E8F3EC;--lavink:#087653;
+ --coral:#10A875;--coralsoft:#DFF2E7;--sage:#E3F1E5;--sageink:#31724F;
+ --cc-primary:#087653;--cc-primary-dark:#064532;--cc-accent:#10A875;
+ --cc-mint:#E8F3EC;--cc-tint:#F2F8F4;--cc-page:#F5F9F6;--cc-text:#142D24;--cc-muted:#536B60;--cc-line:#D8E5DC;
+}
+body{font-family:"DM Sans","Plus Jakarta Sans",Arial,sans-serif!important;color:#142D24!important;background:#F5F9F6!important}
+h1,h2,h3,h4,.welcome h1,.section-heading h2,.card-head h2{font-family:"Manrope","Plus Jakarta Sans","DM Sans",sans-serif!important;color:#064532!important;letter-spacing:-.035em!important}
+aside,.sidebar,aside.sidebar,#adminSidebar{background:#064532!important;color:#F2FAF5!important}
+aside .nav a,aside.sidebar a,#adminSidebar a{color:#D8EADF!important}
+aside .nav a.active,aside.sidebar a.active,#adminSidebar a.active{background:#EAF5ED!important;color:#064532!important}
+aside .nav a:hover,aside.sidebar a:hover,#adminSidebar a:hover{background:#FFFFFF18!important;color:#fff!important}
+.primary,button.primary,.btn-primary,.action-button{background:#087653!important;border-color:#087653!important;color:#fff!important}
+.primary:hover,button.primary:hover{background:#064532!important}
+.metric-icon,.shortcut-icon,.case-avatar,.profile-avatar{background:#E4F2E8!important;color:#087653!important}
+.notice{background:#F0F7F1!important;border-color:#D7E8DA!important;color:#385B47!important}
+.login-screen{background:linear-gradient(135deg,#F5F9F6,#E6F2E9 60%,#F7FAF7)!important}
+.login-brand,.login-card h1,.login-card label{color:#064532!important}
+.login-card .primary{background:#087653!important}
+.toast{background:#064532!important}
+
+/* Sharper, consistent public-site surfaces and accessible contrast. */
+:root{--navy:var(--cc-primary-dark);--teal:var(--cc-primary);--green:var(--cc-primary);--deep:var(--cc-primary-dark);--ink:var(--cc-text);--muted:var(--cc-muted);--line:var(--cc-line)}
+body{background:var(--cc-page);color:var(--cc-text)}
+.topline{background:#063D2C!important;color:#E8F3EC!important}
+.topline strong{color:var(--cc-lime)!important}
+.nav,header.nav,.header,.site-header{background:rgba(255,255,255,.97)!important;color:var(--cc-text)!important;border-bottom:1px solid var(--cc-line)!important;box-shadow:0 5px 22px rgba(6,69,50,.055)!important}
+.links a,.nav a{color:#29483A!important}
+.links a:hover,.nav a:hover,.links a[aria-current=page]{color:var(--cc-primary)!important}
+.hero,.contact-hero{background:linear-gradient(125deg,#EAF4ED 0%,#FFFFFF 56%,#E1F0E6 100%)!important;color:var(--cc-text)!important}
+.hero h1,.hero h2,.hero h3,.contact-hero h1{color:var(--cc-primary-dark)!important}
+.hero p,.hero-copy,.lead,.contact-hero p{color:#4D6559!important}
+.eyebrow,.kicker,.section-label{color:var(--cc-primary)!important}
+.button.primary,.btn.primary,.btn.dark,.button-primary,.primary-action{background:var(--cc-primary)!important;border-color:var(--cc-primary)!important;color:#fff!important}
+.button.primary:hover,.btn.primary:hover,.btn.dark:hover{background:var(--cc-primary-dark)!important}
+.card,.path,.feature-card,.resource-card,.insight-card,.service-card,.info-card,.faq-item,.contact-card{
+ border-color:var(--cc-line)!important;box-shadow:var(--cc-shadow)!important;border-radius:18px!important
+}
+.section.tint,.section.white,.tint{background:#EDF5EF!important}
+
+/* Footer: content-led height, clear hierarchy, generous spacing and responsive columns. */
+footer,.footer{
+ box-sizing:border-box!important;height:auto!important;min-height:0!important;max-height:none!important;
+ padding:48px 0 20px!important;overflow:visible!important;
+ background:#063D2C!important;color:#F5FBF7!important;border-top:4px solid #10A875!important;
+}
+footer>.wrap,.footer>.wrap{width:min(1200px,calc(100% - 48px));height:auto!important;min-height:0!important;
+ margin:0 auto;display:block!important}
+footer .footer-grid,footer .foot-top,footer .footer-top,.footer .footer-grid,.footer .foot-top,.footer .footer-top{
+ display:grid!important;grid-template-columns:minmax(230px,1.45fr) repeat(3,minmax(0,1fr))!important;
+ align-items:start!important;gap:34px!important;padding:0 0 34px!important;margin:0!important;
+}
+footer .footer-brand img,footer .foot-brand img,.footer .footer-brand img,.footer .foot-brand img{
+ width:auto!important;height:auto!important;max-width:210px!important;max-height:64px!important;object-fit:contain!important;
+}
+footer .footer-brand p,footer .foot-brand p,.footer .footer-brand p,.footer .foot-brand p{
+ max-width:290px!important;margin:16px 0 0!important;color:#C8DDD1!important;font-size:13px!important;line-height:1.75!important;
+}
+footer .footer-col strong,footer .foot-col b,footer .footer-col b,.footer .footer-col strong,.footer .foot-col b{
+ display:block;color:#FFFFFF!important;font:800 12px/1.4 "Manrope","DM Sans",sans-serif!important;
+ letter-spacing:.06em;text-transform:uppercase;margin:5px 0 16px!important;
+}
+footer .footer-col a,footer .foot-col a,footer .footlinks a,footer .foot-links a,
+.footer .footer-col a,.footer .foot-col a,.footer .footlinks a,.footer .foot-links a{
+ display:block;color:#C8DDD1!important;font-size:12px!important;line-height:1.6!important;
+ padding:5px 0!important;text-decoration:none!important;transition:color .18s ease,transform .18s ease;
+}
+footer a:hover,.footer a:hover{color:#DDF28C!important}
+footer .footer-bottom,footer .foot-bottom,.footer .footer-bottom,.footer .foot-bottom{
+ display:flex!important;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+ margin:0!important;padding:18px 0 0!important;border-top:1px solid #FFFFFF26!important;
+ color:#B8CFC2!important;font-size:11px!important;line-height:1.7!important;
+}
+footer .footer-bottom a,footer .foot-bottom a,.footer .footer-bottom a,.footer .foot-bottom a{
+ color:#E0EEE5!important;margin:0 0 0 18px!important;
+}
+footer .disclaimer,.footer .disclaimer{margin:0 0 18px!important;padding:12px 14px!important;
+ border:1px solid #FFFFFF25!important;border-radius:12px!important;background:#FFFFFF0A!important;
+ color:#C8DDD1!important;font-size:11px!important;line-height:1.6!important}
+@media(max-width:800px){
+ footer,.footer{padding:38px 0 18px!important}
+ footer>.wrap,.footer>.wrap{width:calc(100% - 36px)}
+ footer .footer-grid,footer .foot-top,footer .footer-top,.footer .footer-grid,.footer .foot-top,.footer .footer-top{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:24px 18px!important;padding-bottom:26px!important}
+ footer .footer-brand,footer .foot-brand,.footer .footer-brand,.footer .foot-brand{grid-column:1/-1!important}
+ footer .footer-brand p,footer .foot-brand p,.footer .footer-brand p,.footer .foot-brand p{max-width:420px!important}
+ footer .footer-bottom,.footer .footer-bottom{display:block!important}
+ footer .footer-bottom>span,.footer .footer-bottom>span{display:block;margin:4px 0}
+ footer .footer-bottom a,footer .foot-bottom a,.footer .footer-bottom a,.footer .foot-bottom a{margin:0 14px 0 0!important}
+}
+@media(max-width:420px){
+ footer .footer-grid,footer .foot-top,footer .footer-top,.footer .footer-grid,.footer .foot-top,.footer .footer-top{gap:20px 12px!important}
+ footer .footer-col a,footer .foot-col a,footer .footlinks a,.footer .footer-col a,.footer .foot-col a{font-size:11px!important}
+}

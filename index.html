@@ -37,6 +37,15 @@
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 /* Match the 90% scale used throughout the rest of the site. */
 html { zoom: 0.9; }
+
+/* Preserve the homepage's real healthcare photograph while improving its text contrast. */
+.hero{background:#063D2C!important;color:#fff!important}
+.hero:after{background:linear-gradient(90deg,rgba(3,35,27,.82) 0%,rgba(4,53,40,.68) 48%,rgba(4,53,40,.32) 78%,rgba(4,53,40,.14) 100%),linear-gradient(0deg,rgba(3,35,27,.28),transparent 58%)!important}
+.hero h1,.hero h1 span{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 2px 24px #001b14a6!important}
+.hero-copy{color:#E4F0E8!important}
+.hero .eyebrow{color:#DDF28C!important}
+.hero .eyebrow:before{background:#DDF28C!important}
+
 </style>
 </head>
 <body>
