@@ -1,3 +1,4 @@
+@import url('./page-standard.css');
 /* ClinicConsilium unified application experience — shared by public pages and every dashboard. */
 :root{color-scheme:light;--cc-primary:#075E45;--cc-primary-dark:#043D2E;--cc-accent:#0B8060;--cc-mint:#E8F3ED;--cc-tint:#F2F8F5;--cc-surface:#FFFFFF;--cc-page:#F6FAF8;--cc-text:#102B24;--cc-muted:#52685E;--cc-line:#D8E6DE;--cc-shadow:0 12px 32px rgba(4,61,46,.07);--cc-shadow-hover:0 18px 42px rgba(4,61,46,.12);--cc-radius:20px;--cc-radius-sm:14px;--cc-focus:0 0 0 3px rgba(11,128,96,.2)}
 html{scroll-behavior:smooth;scroll-padding-top:96px}body{color:var(--cc-text);background:var(--cc-page);font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
